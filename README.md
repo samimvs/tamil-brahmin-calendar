@@ -11,13 +11,13 @@ Free calendar feeds for Tamil Brahmin (Smartha) tharpanam days, festivals and mo
 | Monthly vratams | Ekadasi (Smartha dates), Pradosham, Sankatahara Chaturthi, Sashti, Pournami |
 | Any mix | The page lets people tick what they want (for example, only tharpanam, or only festivals) and gives one subscribe link for that mix |
 
-Each event shows the Tamil date and the tithi, star or transit times in IST. Every event has an alert at 6 PM the evening before.
+Each event shows the Tamil date and the tithi, star or transit times in IST. Every event has two alerts: 6 PM the evening before and 6 AM on the day.
 
 ## How to subscribe
 
 Open https://samimvs.github.io/tamil-brahmin-calendar/, tick what you want, and tap **Apple Calendar** or **Google Calendar**. The page also lists upcoming dates for whatever you've picked.
 
-Reminders come from your own calendar app – nothing is sent from this site.
+Reminders (6 PM the evening before and 6 AM on the day) come from your own calendar app – nothing is sent from this site.
 
 - **iPhone/iPad:** turn **Remove Alerts** off in Subscription Details (it's on by default), or later in Settings → Calendar → Accounts → Subscribed Calendars.
 - **Mac:** in the subscription dialog, untick **Remove: Alerts**.

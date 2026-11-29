@@ -53,6 +53,11 @@ def to_ievent(e, stamp):
     al.add("description", f"Tomorrow: {e.title}")
     al.add("trigger", timedelta(hours=-6))  # 6:00 PM the evening before
     ev.add_component(al)
+    al2 = Alarm()
+    al2.add("action", "DISPLAY")
+    al2.add("description", f"Today: {e.title}")
+    al2.add("trigger", timedelta(hours=6))  # 6:00 AM on the day
+    ev.add_component(al2)
     return ev
 
 
