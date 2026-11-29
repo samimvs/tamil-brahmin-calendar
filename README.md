@@ -9,18 +9,21 @@ Free calendar feeds for Tamil Brahmin (Smartha) tharpanam days, festivals and mo
 | Tharpanam | Every Amavasai (Thai, Aadi and Mahalaya marked), masa pirappu (sankramanam) tharpanam, all Mahalaya Paksham days, and grahanam visible from Chennai |
 | Festivals | Pongal, Puthandu, Avani Avittam, Gayatri Japam, Varalakshmi Vratam, Vinayagar Chathurthi, Navaratri, Deepavali, Karthigai Deepam, Vaikunta Ekadasi and more |
 | Monthly vratams | Ekadasi (Smartha dates), Pradosham, Sankatahara Chaturthi, Sashti, Pournami |
-| All | Everything above in one calendar |
+| Any mix | The page lets people tick what they want (for example, only tharpanam, or only festivals) and gives one subscribe link for that mix |
 
 Each event shows the Tamil date and the tithi, star or transit times in IST. Every event has an alert at 6 PM the evening before.
 
 ## How to subscribe
 
-Open the project page (GitHub Pages link in this repo's About section) and tap **Apple Calendar** or **Google Calendar** next to the calendar you want.
+Open https://samimvs.github.io/tamil-brahmin-calendar/, tick what you want, and tap **Apple Calendar** or **Google Calendar**. The page also lists upcoming dates for whatever you've picked.
 
-- **Apple Calendar on Mac:** in the subscription dialog, untick **Remove: Alerts** to keep the 6 PM reminders.
+Reminders come from your own calendar app – nothing is sent from this site.
+
+- **iPhone/iPad:** turn **Remove Alerts** off in Subscription Details (it's on by default), or later in Settings → Calendar → Accounts → Subscribed Calendars.
+- **Mac:** in the subscription dialog, untick **Remove: Alerts**.
 - **Google Calendar:** Google ignores alerts in subscribed calendars. Open the calendar's settings and add a notification (for example, 1 day before at 6 PM). Google also refreshes subscribed calendars slowly – up to a day.
 
-Pick either **All** or the separate calendars – not both – or you'll see every event twice.
+Subscribe to one mix only, or you'll see some events twice.
 
 ## How the dates are worked out
 

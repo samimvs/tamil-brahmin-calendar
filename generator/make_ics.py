@@ -68,9 +68,27 @@ def main(outdir="."):
         allc.add_component(to_ievent(e, stamp))
     files = {"tamil-brahmin-all.ics": allc}
     files.update({f"tamil-brahmin-{k}.ics": c for k, c in per.items()})
+    # Two-category combinations, so the page's filter can offer any mix as one feed.
+    names = {"tharpanam": "Tharpanam", "festival": "Festivals", "vratam": "Vratams"}
+    keys = list(CALS)
+    for i in range(len(keys)):
+        for j in range(i + 1, len(keys)):
+            a, b = keys[i], keys[j]
+            c = make_cal(f"Tamil Brahmin – {names[a]} + {names[b]}", CALS[a][1],
+                         f"{CALS[a][2]} {CALS[b][2]}")
+            for e in events:
+                if e.category in (a, b):
+                    c.add_component(to_ievent(e, stamp))
+            files[f"tamil-brahmin-{a}-{b}.ics"] = c
     for fn, c in files.items():
         with open(f"{outdir}/{fn}", "wb") as f:
             f.write(c.to_ical())
+    # JSON for the page's upcoming-dates list
+    import json
+    with open(f"{outdir}/events.json", "w") as f:
+        json.dump([{"date": e.day.isoformat(), "title": e.title, "cat": e.category,
+                    "note": e.desc[1] if len(e.desc) > 1 else ""} for e in events],
+                  f, ensure_ascii=False, separators=(",", ":"))
     # review listing
     with open(f"{outdir}/tamil-brahmin-event-list.txt", "w") as f:
         for e in events:

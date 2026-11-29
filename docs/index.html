@@ -6,25 +6,37 @@
 <title>Tamil Brahmin calendar – tharpanam, festivals and vratams</title>
 <meta name="description" content="Free calendar feeds for Amavasai, masa pirappu and Mahalaya tharpanam, Tamil festivals and monthly vratams. Works with Apple and Google Calendar.">
 <style>
-  :root{--bg:#fbf7f0;--ink:#2b2118;--muted:#6b5d4f;--line:#e6dccd;--card:#fff;--accent:#9a5b13;--accent2:#7a4610}
-  @media (prefers-color-scheme: dark){:root{--bg:#1b1612;--ink:#f1e9df;--muted:#b9a993;--line:#3a3028;--card:#241d18;--accent:#e0a458;--accent2:#f0b86c}}
+  :root{--bg:#fbf7f0;--ink:#2b2118;--muted:#6b5d4f;--line:#e6dccd;--card:#fff;--accent:#9a5b13;--t:#B8860B;--f:#C0392B;--v:#2E86C1}
+  @media (prefers-color-scheme: dark){:root{--bg:#1b1612;--ink:#f1e9df;--muted:#b9a993;--line:#3a3028;--card:#241d18;--accent:#e0a458}}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
   main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
   .lamp{font-size:34px}
   h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:34px;line-height:1.2;margin:8px 0 10px}
-  .lead{color:var(--muted);font-size:18px;margin:0 0 32px}
+  h2{font-size:20px;margin:0 0 6px}
+  h3{font-size:17px;margin:36px 0 8px}
+  .lead{color:var(--muted);font-size:18px;margin:0 0 28px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:14px 0}
-  .card h2{margin:0 0 4px;font-size:19px}
-  .card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+  .muted{color:var(--muted);font-size:15px;margin:0 0 14px}
+  .choices{display:grid;gap:10px;margin:0 0 18px}
+  .choice{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer}
+  .choice input{margin-top:4px;width:18px;height:18px;accent-color:var(--accent)}
+  .choice b{display:block}
+  .choice span{color:var(--muted);font-size:14px}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
   .row{display:flex;flex-wrap:wrap;gap:8px}
   a.btn{display:inline-block;text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:9px;border:1px solid var(--accent);color:var(--accent)}
   a.btn.primary{background:var(--accent);color:var(--card)}
-  a.btn:hover{border-color:var(--accent2)}
-  .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-radius:20px;padding:2px 9px;margin-left:6px;vertical-align:2px}
-  h3{font-size:17px;margin:36px 0 8px}
+  .warn{color:var(--f);font-size:14px;margin:0}
   ul{padding-left:20px;margin:6px 0}
   li{margin:4px 0}
+  .ev{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+  .ev:first-child{border-top:0}
+  .ev .d{font-weight:600;font-size:14px}
+  .ev .d small{display:block;font-weight:400;color:var(--muted)}
+  .ev .t{font-size:15px}
+  .ev .n{color:var(--muted);font-size:13px}
+  button.more{margin-top:10px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
   .note{font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
 </style>
 </head>
@@ -32,15 +44,41 @@
 <main>
   <div class="lamp" aria-hidden="true">🪔</div>
   <h1>Tamil Brahmin calendar</h1>
-  <p class="lead">Tharpanam days, festivals and monthly vratams in your phone's calendar – with a reminder at 6 PM the evening before. Subscribe once; dates keep updating.</p>
+  <p class="lead">Tharpanam days, festivals and monthly vratams in your phone's calendar, with a reminder at 6 PM the evening before. Subscribe once and the dates keep updating.</p>
 
-  <div id="cals"></div>
+  <section class="card">
+    <h2>1. Choose what you want</h2>
+    <p class="muted">You'll get one calendar with just these.</p>
+    <div class="choices">
+      <label class="choice"><input type="checkbox" value="tharpanam" checked>
+        <div><b><i class="dot" style="background:var(--t)"></i>Tharpanam and rituals</b>
+        <span>Amavasai, masa pirappu (sankramanam), Mahalaya Paksham, grahanam</span></div></label>
+      <label class="choice"><input type="checkbox" value="festival" checked>
+        <div><b><i class="dot" style="background:var(--f)"></i>Festivals</b>
+        <span>Pongal, Puthandu, Avani Avittam, Varalakshmi Vratam, Navaratri, Deepavali, Karthigai Deepam and more</span></div></label>
+      <label class="choice"><input type="checkbox" value="vratam">
+        <div><b><i class="dot" style="background:var(--v)"></i>Monthly vratams</b>
+        <span>Ekadasi, Pradosham, Sankatahara Chaturthi, Sashti, Pournami – about 7 a month</span></div></label>
+    </div>
+    <h2>2. Add it to your calendar</h2>
+    <div class="row" id="links"></div>
+    <p class="warn" id="none" hidden>Pick at least one.</p>
+  </section>
 
-  <h3>Before you subscribe</h3>
+  <section class="card">
+    <h2>Coming up</h2>
+    <p class="muted">Showing what you've picked above.</p>
+    <div id="list"></div>
+    <button class="more" id="more">Show more</button>
+  </section>
+
+  <h3>About the reminders</h3>
   <ul>
-    <li>Choose <strong>All</strong> or the separate calendars – not both – or you'll see every event twice.</li>
-    <li><strong>Apple Calendar on Mac:</strong> in the subscription dialog, untick <em>Remove: Alerts</em> to keep the reminders.</li>
-    <li><strong>Google Calendar:</strong> Google skips alerts in subscribed calendars. Open the calendar's settings and add a notification yourself. New dates can take up to a day to appear.</li>
+    <li>Your own calendar app shows the reminder at 6 PM the day before. Nothing is sent from this site, and we never see who subscribes.</li>
+    <li><strong>iPhone and iPad:</strong> when you subscribe, tap <em>Subscription Details</em> (or later, Settings → Calendar → Accounts → Subscribed Calendars) and turn <strong>Remove Alerts</strong> off. It's on by default, which hides the reminders.</li>
+    <li><strong>Mac:</strong> in the subscription dialog, untick <strong>Remove: Alerts</strong>.</li>
+    <li><strong>Google Calendar:</strong> Google ignores reminders in subscribed calendars. Open the calendar's settings and add your own notification. New dates can take up to a day to appear.</li>
+    <li>Don't want reminders? Leave Remove Alerts on.</li>
   </ul>
 
   <h3>How dates are worked out</h3>
@@ -54,28 +92,59 @@
   <p class="note">Vakyam panchangams can put some dates a day later. For rituals, please confirm with your family vadhyar. <a href="tamil-brahmin-event-list.txt">See every date as a plain list</a>.</p>
 </main>
 <script>
-  const cals = [
-    {file:"tamil-brahmin-tharpanam.ics", name:"Tharpanam", tag:"Most useful", desc:"Amavasai, masa pirappu (sankramanam), Mahalaya Paksham and grahanam."},
-    {file:"tamil-brahmin-festival.ics", name:"Festivals", desc:"Pongal, Puthandu, Avani Avittam, Varalakshmi Vratam, Navaratri, Deepavali, Karthigai Deepam and more."},
-    {file:"tamil-brahmin-vratam.ics", name:"Monthly vratams", desc:"Ekadasi, Pradosham, Sankatahara Chaturthi, Sashti and Pournami – about 7 a month."},
-    {file:"tamil-brahmin-all.ics", name:"All in one", desc:"Everything above in a single calendar."}
-  ];
+  const ORDER = ["tharpanam", "festival", "vratam"];
+  const COLOR = {tharpanam: "var(--t)", festival: "var(--f)", vratam: "var(--v)"};
   const base = new URL(".", location.href);
-  const box = document.getElementById("cals");
-  for (const c of cals) {
-    const https = new URL(c.file, base).href;
+  const boxes = [...document.querySelectorAll(".choice input")];
+  const links = document.getElementById("links");
+  const none = document.getElementById("none");
+  const list = document.getElementById("list");
+  const more = document.getElementById("more");
+  let events = [], shown = 12;
+
+  function selected() { return ORDER.filter(k => boxes.find(b => b.value === k).checked); }
+
+  function feedFile(sel) {
+    if (sel.length === 3) return "tamil-brahmin-all.ics";
+    return "tamil-brahmin-" + sel.join("-") + ".ics";
+  }
+
+  function renderLinks() {
+    const sel = selected();
+    links.innerHTML = "";
+    none.hidden = sel.length > 0;
+    if (!sel.length) return;
+    const https = new URL(feedFile(sel), base).href;
     const webcal = https.replace(/^https?:/, "webcal:");
     const google = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
-    const el = document.createElement("div");
-    el.className = "card";
-    el.innerHTML = `<h2>${c.name}${c.tag ? `<span class="tag">${c.tag}</span>` : ""}</h2><p>${c.desc}</p>
-      <div class="row">
-        <a class="btn primary" href="${webcal}">Apple Calendar</a>
-        <a class="btn" href="${google}" target="_blank" rel="noopener">Google Calendar</a>
-        <a class="btn" href="${https}" download>Download .ics</a>
-      </div>`;
-    box.appendChild(el);
+    links.innerHTML =
+      `<a class="btn primary" href="${webcal}">Apple Calendar</a>
+       <a class="btn" href="${google}" target="_blank" rel="noopener">Google Calendar</a>
+       <a class="btn" href="${https}" download>Download .ics</a>`;
   }
+
+  function esc(s) { return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+  function renderList() {
+    const sel = selected();
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const items = events.filter(e => sel.includes(e.cat) && new Date(e.date + "T00:00") >= today);
+    list.innerHTML = items.slice(0, shown).map(e => {
+      const d = new Date(e.date + "T00:00");
+      const day = d.toLocaleDateString("en-IN", {day: "numeric", month: "short"});
+      const wk = d.toLocaleDateString("en-IN", {weekday: "short"}) + " " + d.getFullYear();
+      return `<div class="ev"><div class="d">${day}<small>${wk}</small></div>
+        <div><div class="t"><i class="dot" style="background:${COLOR[e.cat]}"></i>${esc(e.title)}</div>
+        <div class="n">${esc(e.note)}</div></div></div>`;
+    }).join("") || `<p class="muted">Nothing to show – pick a calendar above.</p>`;
+    more.hidden = items.length <= shown;
+  }
+
+  boxes.forEach(b => b.addEventListener("change", () => { shown = 12; renderLinks(); renderList(); }));
+  more.addEventListener("click", () => { shown += 24; renderList(); });
+  renderLinks();
+  fetch("events.json").then(r => r.json()).then(d => { events = d; renderList(); })
+    .catch(() => { list.innerHTML = `<p class="muted">Couldn't load the list. <a href="tamil-brahmin-event-list.txt">Open the plain list</a>.</p>`; more.hidden = true; });
 </script>
 </body>
 </html>
