@@ -1,0 +1,362 @@
+2026-10-01 Thu  [tharpanam]  🪔 Mahalaya Paksham – Sashti
+2026-10-02 Fri  [tharpanam]  🪔 Mahalaya Paksham – Saptami
+2026-10-03 Sat  [tharpanam]  🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
+2026-10-04 Sun  [tharpanam]  🪔 Mahalaya Paksham – Navami
+2026-10-05 Mon  [tharpanam]  🪔 Mahalaya Paksham – Dasami
+2026-10-06 Tue  [tharpanam]  🪔 Mahalaya Paksham – Ekadasi
+2026-10-06 Tue  [vratam]  Ekadasi (Krishna paksha)
+2026-10-07 Wed  [tharpanam]  🪔 Mahalaya Paksham – Dvadasi
+2026-10-08 Thu  [tharpanam]  🪔 Mahalaya Paksham – Trayodasi
+2026-10-08 Thu  [vratam]  Pradosham
+2026-10-09 Fri  [tharpanam]  🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mahalayam)
+2026-10-10 Sat  [tharpanam]  🪔 Mahalaya Amavasai – Tharpanam
+2026-10-11 Sun  [festival]  Navaratri begins
+2026-10-11 Sun  [tharpanam]  🪔 Mahalaya Paksham ends – Shukla Prathamai
+2026-10-16 Fri  [vratam]  Sashti viratham
+2026-10-17 Sat  [tharpanam]  🪔 Aippasi masa pirappu – Sankramana tharpanam
+2026-10-20 Tue  [festival]  Saraswati Puja / Ayudha Puja
+2026-10-20 Tue  [festival]  Vijayadasami
+2026-10-22 Thu  [vratam]  Ekadasi (Shukla paksha)
+2026-10-23 Fri  [vratam]  Pradosham
+2026-10-25 Sun  [vratam]  Aippasi Pournami
+2026-10-29 Thu  [vratam]  Sankatahara Chaturthi
+2026-11-05 Thu  [vratam]  Ekadasi (Krishna paksha)
+2026-11-06 Fri  [vratam]  Pradosham
+2026-11-08 Sun  [festival]  Deepavali
+2026-11-08 Sun  [tharpanam]  🪔 Aippasi Amavasai – Tharpanam
+2026-11-15 Sun  [festival]  Soora Samharam (Skanda Sashti)
+2026-11-16 Mon  [tharpanam]  🪔 Karthigai masa pirappu – Sankramana tharpanam
+2026-11-20 Fri  [vratam]  Ekadasi (Shukla paksha)
+2026-11-22 Sun  [vratam]  Pradosham
+2026-11-24 Tue  [festival]  Karthigai Deepam
+2026-11-24 Tue  [vratam]  Karthigai Pournami
+2026-11-27 Fri  [vratam]  Sankatahara Chaturthi
+2026-12-04 Fri  [vratam]  Ekadasi (Krishna paksha)
+2026-12-06 Sun  [vratam]  Pradosham
+2026-12-08 Tue  [tharpanam]  🪔 Karthigai Amavasai – Tharpanam
+2026-12-15 Tue  [festival]  Subrahmanya Sashti
+2026-12-15 Tue  [vratam]  Sashti viratham
+2026-12-16 Wed  [tharpanam]  🪔 Margazhi masa pirappu – Sankramana tharpanam
+2026-12-20 Sun  [festival]  Vaikunta Ekadasi
+2026-12-20 Sun  [vratam]  Ekadasi (Shukla paksha)
+2026-12-21 Mon  [vratam]  Soma Pradosham
+2026-12-23 Wed  [vratam]  Margazhi Pournami
+2026-12-24 Thu  [festival]  Arudra Darisanam (Thiruvathirai)
+2026-12-26 Sat  [vratam]  Sankatahara Chaturthi
+2027-01-03 Sun  [vratam]  Ekadasi (Krishna paksha)
+2027-01-05 Tue  [vratam]  Pradosham
+2027-01-07 Thu  [festival]  Hanumath Jayanthi
+2027-01-07 Thu  [tharpanam]  🪔 Margazhi Amavasai – Tharpanam
+2027-01-13 Wed  [vratam]  Sashti viratham
+2027-01-14 Thu  [festival]  Bhogi Pandigai
+2027-01-15 Fri  [festival]  Thai Pongal
+2027-01-15 Fri  [tharpanam]  🪔 Thai masa pirappu – Sankramana tharpanam
+2027-01-16 Sat  [festival]  Mattu Pongal
+2027-01-18 Mon  [vratam]  Ekadasi (Shukla paksha)
+2027-01-20 Wed  [vratam]  Pradosham
+2027-01-21 Thu  [vratam]  Thai Pournami
+2027-01-22 Fri  [festival]  Thai Poosam
+2027-01-25 Mon  [vratam]  Sankatahara Chaturthi
+2027-02-02 Tue  [vratam]  Ekadasi (Krishna paksha)
+2027-02-03 Wed  [vratam]  Pradosham
+2027-02-06 Sat  [tharpanam]  🪔 Thai Amavasai – Tharpanam
+2027-02-12 Fri  [vratam]  Sashti viratham
+2027-02-13 Sat  [festival]  Ratha Saptami
+2027-02-13 Sat  [tharpanam]  🪔 Masi masa pirappu – Sankramana tharpanam
+2027-02-17 Wed  [vratam]  Ekadasi (Shukla paksha)
+2027-02-18 Thu  [vratam]  Pradosham
+2027-02-20 Sat  [festival]  Masi Magam
+2027-02-20 Sat  [vratam]  Masi Pournami
+2027-02-24 Wed  [vratam]  Sankatahara Chaturthi
+2027-03-04 Thu  [vratam]  Ekadasi (Krishna paksha)
+2027-03-05 Fri  [vratam]  Pradosham
+2027-03-06 Sat  [festival]  Maha Shivaratri
+2027-03-07 Sun  [tharpanam]  🪔 Masi Amavasai – Tharpanam
+2027-03-13 Sat  [vratam]  Sashti viratham
+2027-03-15 Mon  [festival]  Karadaiyan Nombu
+2027-03-15 Mon  [tharpanam]  🪔 Panguni masa pirappu – Sankramana tharpanam
+2027-03-18 Thu  [vratam]  Ekadasi (Shukla paksha)
+2027-03-20 Sat  [vratam]  Sani Pradosham
+2027-03-21 Sun  [vratam]  Panguni Pournami
+2027-03-22 Mon  [festival]  Panguni Uthiram
+2027-03-25 Thu  [vratam]  Sankatahara Chaturthi
+2027-04-02 Fri  [vratam]  Ekadasi (Krishna paksha)
+2027-04-04 Sun  [vratam]  Pradosham
+2027-04-06 Tue  [tharpanam]  🪔 Panguni Amavasai – Tharpanam
+2027-04-12 Mon  [vratam]  Sashti viratham
+2027-04-14 Wed  [festival]  Tamil Puthandu (Tamil New Year)
+2027-04-14 Wed  [tharpanam]  🪔 Chithirai masa pirappu – Sankramana tharpanam
+2027-04-15 Thu  [festival]  Sri Rama Navami
+2027-04-17 Sat  [vratam]  Ekadasi (Shukla paksha)
+2027-04-18 Sun  [vratam]  Pradosham
+2027-04-20 Tue  [festival]  Chitra Pournami
+2027-04-20 Tue  [vratam]  Chithirai Pournami
+2027-04-24 Sat  [vratam]  Sankatahara Chaturthi
+2027-05-02 Sun  [vratam]  Ekadasi (Krishna paksha)
+2027-05-04 Tue  [vratam]  Pradosham
+2027-05-06 Thu  [tharpanam]  🪔 Chithirai Amavasai – Tharpanam
+2027-05-09 Sun  [festival]  Akshaya Thiruthiyai
+2027-05-10 Mon  [festival]  Adi Sankara Jayanthi
+2027-05-11 Tue  [vratam]  Sashti viratham
+2027-05-15 Sat  [tharpanam]  🪔 Vaikasi masa pirappu – Sankramana tharpanam
+2027-05-16 Sun  [vratam]  Ekadasi (Shukla paksha)
+2027-05-17 Mon  [vratam]  Soma Pradosham
+2027-05-19 Wed  [vratam]  Vaikasi Pournami
+2027-05-20 Thu  [festival]  Vaikasi Visakam
+2027-05-23 Sun  [vratam]  Sankatahara Chaturthi
+2027-06-01 Tue  [vratam]  Ekadasi (Krishna paksha)
+2027-06-02 Wed  [vratam]  Pradosham
+2027-06-04 Fri  [tharpanam]  🪔 Vaikasi Amavasai – Tharpanam
+2027-06-09 Wed  [vratam]  Sashti viratham
+2027-06-14 Mon  [vratam]  Ekadasi (Shukla paksha)
+2027-06-15 Tue  [tharpanam]  🪔 Aani masa pirappu – Sankramana tharpanam
+2027-06-16 Wed  [vratam]  Pradosham
+2027-06-18 Fri  [vratam]  Aani Pournami
+2027-06-22 Tue  [vratam]  Sankatahara Chaturthi
+2027-06-30 Wed  [vratam]  Ekadasi (Krishna paksha)
+2027-07-01 Thu  [vratam]  Pradosham
+2027-07-03 Sat  [tharpanam]  🪔 Aani Amavasai – Tharpanam
+2027-07-08 Thu  [vratam]  Sashti viratham
+2027-07-14 Wed  [vratam]  Ekadasi (Shukla paksha)
+2027-07-15 Thu  [vratam]  Pradosham
+2027-07-16 Fri  [tharpanam]  🪔 Aadi masa pirappu – Sankramana tharpanam
+2027-07-18 Sun  [vratam]  Aadi Pournami
+2027-07-22 Thu  [vratam]  Sankatahara Chaturthi
+2027-07-29 Thu  [vratam]  Ekadasi (Krishna paksha)
+2027-07-31 Sat  [vratam]  Sani Pradosham
+2027-08-02 Mon  [tharpanam]  🌑 Surya grahanam (solar eclipse) – Grahana tharpanam
+2027-08-02 Mon  [tharpanam]  🪔 Aadi Amavasai – Tharpanam
+2027-08-03 Tue  [festival]  Aadi Perukku
+2027-08-06 Fri  [festival]  Avani Avittam (Yajur Upakarma)
+2027-08-07 Sat  [festival]  Gayatri Japam
+2027-08-07 Sat  [vratam]  Sashti viratham
+2027-08-12 Thu  [vratam]  Ekadasi (Shukla paksha)
+2027-08-13 Fri  [festival]  Varalakshmi Vratam
+2027-08-14 Sat  [vratam]  Sani Pradosham
+2027-08-16 Mon  [vratam]  Aadi Pournami
+2027-08-17 Tue  [tharpanam]  🪔 Avani masa pirappu – Sankramana tharpanam
+2027-08-20 Fri  [vratam]  Maha Sankatahara Chaturthi
+2027-08-25 Wed  [festival]  Gokulashtami (Krishna Jayanthi)
+2027-08-28 Sat  [vratam]  Ekadasi (Krishna paksha)
+2027-08-29 Sun  [vratam]  Pradosham
+2027-08-31 Tue  [tharpanam]  🪔 Avani Amavasai – Tharpanam
+2027-09-04 Sat  [festival]  Vinayagar Chathurthi
+2027-09-05 Sun  [vratam]  Sashti viratham
+2027-09-11 Sat  [vratam]  Ekadasi (Shukla paksha)
+2027-09-13 Mon  [vratam]  Soma Pradosham
+2027-09-15 Wed  [vratam]  Avani Pournami
+2027-09-16 Thu  [tharpanam]  🪔 Mahalaya Paksham – Prathamai
+2027-09-17 Fri  [tharpanam]  🪔 Mahalaya Paksham – Dvitiyai
+2027-09-17 Fri  [tharpanam]  🪔 Purattasi masa pirappu – Sankramana tharpanam
+2027-09-18 Sat  [tharpanam]  🪔 Mahalaya Paksham – Tritiyai
+2027-09-19 Sun  [tharpanam]  🪔 Mahalaya Paksham – Chaturthi
+2027-09-19 Sun  [vratam]  Sankatahara Chaturthi
+2027-09-20 Mon  [tharpanam]  🪔 Mahalaya Paksham – Panchami (Mahabharani)
+2027-09-21 Tue  [tharpanam]  🪔 Mahalaya Paksham – Sashti
+2027-09-22 Wed  [tharpanam]  🪔 Mahalaya Paksham – Saptami
+2027-09-23 Thu  [tharpanam]  🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
+2027-09-24 Fri  [tharpanam]  🪔 Mahalaya Paksham – Navami
+2027-09-25 Sat  [tharpanam]  🪔 Mahalaya Paksham – Dasami
+2027-09-26 Sun  [tharpanam]  🪔 Mahalaya Paksham – Ekadasi
+2027-09-26 Sun  [vratam]  Ekadasi (Krishna paksha)
+2027-09-27 Mon  [tharpanam]  🪔 Mahalaya Paksham – Dvadasi
+2027-09-27 Mon  [vratam]  Soma Pradosham
+2027-09-28 Tue  [tharpanam]  🪔 Mahalaya Paksham – Trayodasi + Chaturdasi (Sastrahata Mahalayam)
+2027-09-29 Wed  [tharpanam]  🪔 Mahalaya Amavasai – Tharpanam
+2027-09-30 Thu  [festival]  Navaratri begins
+2027-09-30 Thu  [tharpanam]  🪔 Mahalaya Paksham ends – Shukla Prathamai
+2027-10-05 Tue  [vratam]  Sashti viratham
+2027-10-09 Sat  [festival]  Saraswati Puja / Ayudha Puja
+2027-10-09 Sat  [festival]  Vijayadasami
+2027-10-11 Mon  [vratam]  Ekadasi (Shukla paksha)
+2027-10-12 Tue  [vratam]  Pradosham
+2027-10-15 Fri  [vratam]  Purattasi Pournami
+2027-10-18 Mon  [tharpanam]  🪔 Aippasi masa pirappu – Sankramana tharpanam
+2027-10-18 Mon  [vratam]  Sankatahara Chaturthi
+2027-10-25 Mon  [vratam]  Ekadasi (Krishna paksha)
+2027-10-27 Wed  [vratam]  Pradosham
+2027-10-28 Thu  [festival]  Deepavali
+2027-10-29 Fri  [tharpanam]  🪔 Aippasi Amavasai – Tharpanam
+2027-11-04 Thu  [festival]  Soora Samharam (Skanda Sashti)
+2027-11-10 Wed  [vratam]  Ekadasi (Shukla paksha)
+2027-11-11 Thu  [vratam]  Pradosham
+2027-11-13 Sat  [vratam]  Aippasi Pournami
+2027-11-17 Wed  [tharpanam]  🪔 Karthigai masa pirappu – Sankramana tharpanam
+2027-11-17 Wed  [vratam]  Sankatahara Chaturthi
+2027-11-24 Wed  [vratam]  Ekadasi (Krishna paksha)
+2027-11-25 Thu  [vratam]  Pradosham
+2027-11-27 Sat  [tharpanam]  🪔 Karthigai Amavasai – Tharpanam
+2027-12-03 Fri  [festival]  Subrahmanya Sashti
+2027-12-03 Fri  [vratam]  Sashti viratham
+2027-12-09 Thu  [vratam]  Ekadasi (Shukla paksha)
+2027-12-11 Sat  [festival]  Karthigai Deepam
+2027-12-11 Sat  [vratam]  Sani Pradosham
+2027-12-13 Mon  [vratam]  Karthigai Pournami
+2027-12-16 Thu  [tharpanam]  🪔 Margazhi masa pirappu – Sankramana tharpanam
+2027-12-16 Thu  [vratam]  Sankatahara Chaturthi
+2027-12-23 Thu  [vratam]  Ekadasi (Krishna paksha)
+2027-12-25 Sat  [vratam]  Sani Pradosham
+2027-12-27 Mon  [festival]  Hanumath Jayanthi
+2027-12-27 Mon  [tharpanam]  🪔 Margazhi Amavasai – Tharpanam
+2028-01-02 Sun  [vratam]  Sashti viratham
+2028-01-08 Sat  [festival]  Vaikunta Ekadasi
+2028-01-08 Sat  [vratam]  Ekadasi (Shukla paksha)
+2028-01-09 Sun  [vratam]  Pradosham
+2028-01-11 Tue  [festival]  Arudra Darisanam (Thiruvathirai)
+2028-01-11 Tue  [vratam]  Margazhi Pournami
+2028-01-14 Fri  [festival]  Bhogi Pandigai
+2028-01-15 Sat  [festival]  Thai Pongal
+2028-01-15 Sat  [tharpanam]  🪔 Thai masa pirappu – Sankramana tharpanam
+2028-01-15 Sat  [vratam]  Sankatahara Chaturthi
+2028-01-16 Sun  [festival]  Mattu Pongal
+2028-01-22 Sat  [vratam]  Ekadasi (Krishna paksha)
+2028-01-23 Sun  [vratam]  Pradosham
+2028-01-26 Wed  [tharpanam]  🪔 Thai Amavasai – Tharpanam
+2028-02-01 Tue  [vratam]  Sashti viratham
+2028-02-03 Thu  [festival]  Ratha Saptami
+2028-02-07 Mon  [vratam]  Ekadasi (Shukla paksha)
+2028-02-08 Tue  [vratam]  Pradosham
+2028-02-09 Wed  [festival]  Thai Poosam
+2028-02-10 Thu  [vratam]  Thai Pournami
+2028-02-13 Sun  [tharpanam]  🪔 Masi masa pirappu – Sankramana tharpanam
+2028-02-13 Sun  [vratam]  Sankatahara Chaturthi
+2028-02-20 Sun  [vratam]  Ekadasi (Krishna paksha)
+2028-02-22 Tue  [vratam]  Pradosham
+2028-02-23 Wed  [festival]  Maha Shivaratri
+2028-02-24 Thu  [tharpanam]  🪔 Masi Amavasai – Tharpanam
+2028-03-02 Thu  [vratam]  Sashti viratham
+2028-03-07 Tue  [vratam]  Ekadasi (Shukla paksha)
+2028-03-08 Wed  [vratam]  Pradosham
+2028-03-10 Fri  [festival]  Masi Magam
+2028-03-10 Fri  [vratam]  Masi Pournami
+2028-03-13 Mon  [vratam]  Sankatahara Chaturthi
+2028-03-14 Tue  [festival]  Karadaiyan Nombu
+2028-03-14 Tue  [tharpanam]  🪔 Panguni masa pirappu – Sankramana tharpanam
+2028-03-21 Tue  [vratam]  Ekadasi (Krishna paksha)
+2028-03-23 Thu  [vratam]  Pradosham
+2028-03-25 Sat  [tharpanam]  🪔 Panguni Amavasai – Tharpanam
+2028-03-31 Fri  [vratam]  Sashti viratham
+2028-04-03 Mon  [festival]  Sri Rama Navami
+2028-04-05 Wed  [vratam]  Ekadasi (Shukla paksha)
+2028-04-07 Fri  [vratam]  Pradosham
+2028-04-08 Sat  [festival]  Panguni Uthiram
+2028-04-08 Sat  [vratam]  Panguni Pournami
+2028-04-12 Wed  [vratam]  Sankatahara Chaturthi
+2028-04-13 Thu  [tharpanam]  🪔 Chithirai masa pirappu – Sankramana tharpanam
+2028-04-14 Fri  [festival]  Tamil Puthandu (Tamil New Year)
+2028-04-20 Thu  [vratam]  Ekadasi (Krishna paksha)
+2028-04-22 Sat  [vratam]  Sani Pradosham
+2028-04-24 Mon  [tharpanam]  🪔 Chithirai Amavasai – Tharpanam
+2028-04-27 Thu  [festival]  Akshaya Thiruthiyai
+2028-04-29 Sat  [festival]  Adi Sankara Jayanthi
+2028-04-30 Sun  [vratam]  Sashti viratham
+2028-05-05 Fri  [vratam]  Ekadasi (Shukla paksha)
+2028-05-06 Sat  [vratam]  Sani Pradosham
+2028-05-08 Mon  [festival]  Chitra Pournami
+2028-05-08 Mon  [vratam]  Chithirai Pournami
+2028-05-12 Fri  [vratam]  Sankatahara Chaturthi
+2028-05-14 Sun  [tharpanam]  🪔 Vaikasi masa pirappu – Sankramana tharpanam
+2028-05-20 Sat  [vratam]  Ekadasi (Krishna paksha)
+2028-05-21 Sun  [vratam]  Pradosham
+2028-05-23 Tue  [tharpanam]  🪔 Vaikasi Amavasai – Tharpanam
+2028-05-29 Mon  [vratam]  Sashti viratham
+2028-06-03 Sat  [vratam]  Ekadasi (Shukla paksha)
+2028-06-04 Sun  [vratam]  Pradosham
+2028-06-05 Mon  [festival]  Vaikasi Visakam
+2028-06-06 Tue  [vratam]  Vaikasi Pournami
+2028-06-10 Sat  [vratam]  Sankatahara Chaturthi
+2028-06-15 Thu  [tharpanam]  🪔 Aani masa pirappu – Sankramana tharpanam
+2028-06-18 Sun  [vratam]  Ekadasi (Krishna paksha)
+2028-06-20 Tue  [vratam]  Pradosham
+2028-06-22 Thu  [tharpanam]  🪔 Aani Amavasai – Tharpanam
+2028-06-27 Tue  [vratam]  Sashti viratham
+2028-07-02 Sun  [vratam]  Ekadasi (Shukla paksha)
+2028-07-04 Tue  [vratam]  Pradosham
+2028-07-06 Thu  [tharpanam]  🌑 Chandra grahanam (lunar eclipse) – Grahana tharpanam
+2028-07-06 Thu  [vratam]  Aani Pournami
+2028-07-10 Mon  [vratam]  Sankatahara Chaturthi
+2028-07-16 Sun  [tharpanam]  🪔 Aadi masa pirappu – Sankramana tharpanam
+2028-07-18 Tue  [vratam]  Ekadasi (Krishna paksha)
+2028-07-19 Wed  [vratam]  Pradosham
+2028-07-21 Fri  [tharpanam]  🪔 Aadi Amavasai – Tharpanam
+2028-07-22 Sat  [tharpanam]  🌑 Surya grahanam (solar eclipse) – Grahana tharpanam
+2028-07-26 Wed  [vratam]  Sashti viratham
+2028-08-01 Tue  [vratam]  Ekadasi (Shukla paksha)
+2028-08-02 Wed  [festival]  Aadi Perukku
+2028-08-02 Wed  [vratam]  Pradosham
+2028-08-04 Fri  [festival]  Varalakshmi Vratam
+2028-08-04 Fri  [vratam]  Aadi Pournami
+2028-08-05 Sat  [festival]  Avani Avittam (Yajur Upakarma)
+2028-08-06 Sun  [festival]  Gayatri Japam
+2028-08-09 Wed  [vratam]  Maha Sankatahara Chaturthi
+2028-08-13 Sun  [festival]  Gokulashtami (Krishna Jayanthi)
+2028-08-16 Wed  [tharpanam]  🪔 Avani masa pirappu – Sankramana tharpanam
+2028-08-16 Wed  [vratam]  Ekadasi (Krishna paksha)
+2028-08-18 Fri  [vratam]  Pradosham
+2028-08-20 Sun  [tharpanam]  🪔 Avani Amavasai – Tharpanam
+2028-08-23 Wed  [festival]  Vinayagar Chathurthi
+2028-08-25 Fri  [vratam]  Sashti viratham
+2028-08-30 Wed  [vratam]  Ekadasi (Shukla paksha)
+2028-09-01 Fri  [vratam]  Pradosham
+2028-09-03 Sun  [vratam]  Avani Pournami
+2028-09-04 Mon  [tharpanam]  🪔 Mahalaya Paksham – Prathamai
+2028-09-05 Tue  [tharpanam]  🪔 Mahalaya Paksham – Dvitiyai
+2028-09-06 Wed  [tharpanam]  🪔 Mahalaya Paksham – Tritiyai
+2028-09-07 Thu  [tharpanam]  🪔 Mahalaya Paksham – Chaturthi
+2028-09-07 Thu  [vratam]  Sankatahara Chaturthi
+2028-09-08 Fri  [tharpanam]  🪔 Mahalaya Paksham – Panchami
+2028-09-09 Sat  [tharpanam]  🪔 Mahalaya Paksham – Panchami (Mahabharani)
+2028-09-10 Sun  [tharpanam]  🪔 Mahalaya Paksham – Sashti
+2028-09-11 Mon  [tharpanam]  🪔 Mahalaya Paksham – Saptami
+2028-09-12 Tue  [tharpanam]  🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
+2028-09-13 Wed  [tharpanam]  🪔 Mahalaya Paksham – Navami
+2028-09-14 Thu  [tharpanam]  🪔 Mahalaya Paksham – Dasami
+2028-09-15 Fri  [tharpanam]  🪔 Mahalaya Paksham – Ekadasi + Dvadasi
+2028-09-15 Fri  [vratam]  Ekadasi (Krishna paksha)
+2028-09-16 Sat  [tharpanam]  🪔 Mahalaya Paksham – Trayodasi
+2028-09-16 Sat  [tharpanam]  🪔 Purattasi masa pirappu – Sankramana tharpanam
+2028-09-16 Sat  [vratam]  Sani Pradosham
+2028-09-17 Sun  [tharpanam]  🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mahalayam)
+2028-09-18 Mon  [tharpanam]  🪔 Mahalaya Amavasai – Tharpanam
+2028-09-19 Tue  [festival]  Navaratri begins
+2028-09-19 Tue  [tharpanam]  🪔 Mahalaya Paksham ends – Shukla Prathamai
+2028-09-23 Sat  [vratam]  Sashti viratham
+2028-09-27 Wed  [festival]  Saraswati Puja / Ayudha Puja
+2028-09-27 Wed  [festival]  Vijayadasami
+2028-09-29 Fri  [vratam]  Ekadasi (Shukla paksha)
+2028-09-30 Sat  [vratam]  Sani Pradosham
+2028-10-03 Tue  [vratam]  Purattasi Pournami
+2028-10-07 Sat  [vratam]  Sankatahara Chaturthi
+2028-10-14 Sat  [vratam]  Ekadasi (Krishna paksha)
+2028-10-15 Sun  [vratam]  Pradosham
+2028-10-17 Tue  [festival]  Deepavali
+2028-10-17 Tue  [tharpanam]  🪔 Aippasi Amavasai – Tharpanam
+2028-10-17 Tue  [tharpanam]  🪔 Aippasi masa pirappu – Sankramana tharpanam
+2028-10-23 Mon  [festival]  Soora Samharam (Skanda Sashti)
+2028-10-29 Sun  [vratam]  Ekadasi (Shukla paksha)
+2028-10-30 Mon  [vratam]  Soma Pradosham
+2028-11-01 Wed  [vratam]  Aippasi Pournami
+2028-11-05 Sun  [vratam]  Sankatahara Chaturthi
+2028-11-12 Sun  [vratam]  Ekadasi (Krishna paksha)
+2028-11-14 Tue  [vratam]  Pradosham
+2028-11-16 Thu  [tharpanam]  🪔 Karthigai Amavasai – Tharpanam
+2028-11-16 Thu  [tharpanam]  🪔 Karthigai masa pirappu – Sankramana tharpanam
+2028-11-21 Tue  [festival]  Subrahmanya Sashti
+2028-11-21 Tue  [vratam]  Sashti viratham
+2028-11-27 Mon  [vratam]  Ekadasi (Shukla paksha)
+2028-11-29 Wed  [vratam]  Pradosham
+2028-12-01 Fri  [festival]  Karthigai Deepam
+2028-12-01 Fri  [vratam]  Karthigai Pournami
+2028-12-05 Tue  [vratam]  Sankatahara Chaturthi
+2028-12-12 Tue  [vratam]  Ekadasi (Krishna paksha)
+2028-12-13 Wed  [vratam]  Pradosham
+2028-12-15 Fri  [tharpanam]  🪔 Karthigai Amavasai – Tharpanam
+2028-12-15 Fri  [tharpanam]  🪔 Margazhi masa pirappu – Sankramana tharpanam
+2028-12-16 Sat  [festival]  Hanumath Jayanthi
+2028-12-21 Thu  [vratam]  Sashti viratham
+2028-12-27 Wed  [festival]  Vaikunta Ekadasi
+2028-12-27 Wed  [vratam]  Ekadasi (Shukla paksha)
+2028-12-29 Fri  [vratam]  Pradosham
+2028-12-31 Sun  [festival]  Arudra Darisanam (Thiruvathirai)
+2028-12-31 Sun  [tharpanam]  🌑 Chandra grahanam (lunar eclipse) – Grahana tharpanam
+2028-12-31 Sun  [vratam]  Margazhi Pournami

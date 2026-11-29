@@ -1,0 +1,29 @@
+name: Refresh calendars
+
+# Rebuilds the .ics files on the 1st of every month so the feed always
+# covers last month through the end of the year after next.
+on:
+  schedule:
+    - cron: "30 0 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r generator/requirements.txt
+      - run: python generator/make_ics.py docs
+      - name: Commit if changed
+        run: |
+          git config user.name "calendar-bot"
+          git config user.email "calendar-bot@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Refresh calendars"
+          git push
