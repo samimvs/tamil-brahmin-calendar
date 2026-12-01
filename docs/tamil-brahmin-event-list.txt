@@ -1,25 +1,3 @@
-2026-10-01 Thu  [tharpanam]  🪔 Mahalaya Paksham – Sashti
-2026-10-02 Fri  [tharpanam]  🪔 Mahalaya Paksham – Saptami
-2026-10-03 Sat  [tharpanam]  🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
-2026-10-04 Sun  [tharpanam]  🪔 Mahalaya Paksham – Navami
-2026-10-05 Mon  [tharpanam]  🪔 Mahalaya Paksham – Dasami
-2026-10-06 Tue  [tharpanam]  🪔 Mahalaya Paksham – Ekadasi
-2026-10-06 Tue  [vratam]  Ekadasi (Krishna paksha)
-2026-10-07 Wed  [tharpanam]  🪔 Mahalaya Paksham – Dvadasi
-2026-10-08 Thu  [tharpanam]  🪔 Mahalaya Paksham – Trayodasi
-2026-10-08 Thu  [vratam]  Pradosham
-2026-10-09 Fri  [tharpanam]  🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mahalayam)
-2026-10-10 Sat  [tharpanam]  🪔 Mahalaya Amavasai – Tharpanam
-2026-10-11 Sun  [festival]  Navaratri begins
-2026-10-11 Sun  [tharpanam]  🪔 Mahalaya Paksham ends – Shukla Prathamai
-2026-10-16 Fri  [vratam]  Sashti viratham
-2026-10-17 Sat  [tharpanam]  🪔 Aippasi masa pirappu – Sankramana tharpanam
-2026-10-20 Tue  [festival]  Saraswati Puja / Ayudha Puja
-2026-10-20 Tue  [festival]  Vijayadasami
-2026-10-22 Thu  [vratam]  Ekadasi (Shukla paksha)
-2026-10-23 Fri  [vratam]  Pradosham
-2026-10-25 Sun  [vratam]  Aippasi Pournami
-2026-10-29 Thu  [vratam]  Sankatahara Chaturthi
 2026-11-05 Thu  [vratam]  Ekadasi (Krishna paksha)
 2026-11-06 Fri  [vratam]  Pradosham
 2026-11-08 Sun  [festival]  Deepavali

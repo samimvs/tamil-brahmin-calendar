@@ -3,542 +3,18 @@ VERSION:2.0
 PRODID:-//Tamil Brahmin Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:Tharpanam days\, festivals and monthly vratams (Tamil Smartha
- \, Thirukanitham\, Chennai).
+X-WR-CALDESC:Tharpanam days, festivals and monthly vratams (Tamil Smartha,
+  Thirukanitham, Chennai).
 X-WR-CALNAME:Tamil Brahmin Calendar
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-APPLE-CALENDAR-COLOR:#B8860B
 X-PUBLISHED-TTL:P1W
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Sashti
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-01@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 15\nMahalaya Paksham day 4: Sashti (Kris
- hna paksha).\nSashti tithi: Thu 1 Oct\, 12:35 PM to Fri 2 Oct\, 10:15 AM I
- ST\nStar in the afternoon: Rohini.\n\nComputed with the Thirukanitham meth
- od (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm wi
- th your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Sashti
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Sashti
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Saptami
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-02@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 16\nMahalaya Paksham day 5: Saptami (Kri
- shna paksha).\nSaptami tithi: Fri 2 Oct\, 10:15 AM to Sat 3 Oct\, 8:00 AM 
- IST\nStar in the afternoon: Mirugaseersham.\n\nComputed with the Thirukani
- tham method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, c
- onfirm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Saptami
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Saptami
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-03@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 17\nMahalaya Paksham day 6: Ashtami (Kri
- shna paksha).\nAshtami tithi: Sat 3 Oct\, 8:00 AM to Sun 4 Oct\, 5:52 AM I
- ST\nStar in the afternoon: Thiruvathirai.\n\nComputed with the Thirukanith
- am method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, con
- firm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Navami
-DTSTART;VALUE=DATE:20261004
-DTEND;VALUE=DATE:20261005
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-04@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 18\nMahalaya Paksham day 7: Navami (Kris
- hna paksha).\nNavami tithi: Sun 4 Oct\, 5:52 AM to Mon 5 Oct\, 3:54 AM IST
- \nStar in the afternoon: Punarpoosam.\n\nComputed with the Thirukanitham m
- ethod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm
-  with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Navami
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Navami
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Dasami
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-05@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 19\nMahalaya Paksham day 8: Dasami (Kris
- hna paksha).\nDasami tithi: Mon 5 Oct\, 3:54 AM to Tue 6 Oct\, 2:08 AM IST
- \nStar in the afternoon: Poosam.\n\nComputed with the Thirukanitham method
-  (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with
-  your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Dasami
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Dasami
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Ekadasi
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-06@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 20\nMahalaya Paksham day 9: Ekadasi (Kri
- shna paksha).\nEkadasi tithi: Tue 6 Oct\, 2:08 AM to Wed 7 Oct\, 12:35 AM 
- IST\nStar in the afternoon: Ayilyam.\n\nComputed with the Thirukanitham me
- thod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm 
- with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Ekadasi
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Ekadasi
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ekadasi (Krishna paksha)
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-DTSTAMP:20261129T103051Z
-UID:ekadasi26-2026-10-06@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Purattasi 20\nEkadasi tithi: Tue 6 Oct\, 2:08 AM t
- o Wed 7 Oct\, 12:35 AM IST\nSmartha (grihastha) date.\n\nComputed with the
-  Thirukanitham method (Lahiri ayanamsa) for Chennai\, Smartha rules. For r
- ituals\, confirm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Ekadasi (Krishna paksha)
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Ekadasi (Krishna paksha)
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Dvadasi
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-07@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 21\nMahalaya Paksham day 10: Dvadasi (Kr
- ishna paksha).\nDvadasi tithi: Wed 7 Oct\, 12:35 AM to Wed 7 Oct\, 11:17 P
- M IST\nStar in the afternoon: Magam.\n\nComputed with the Thirukanitham me
- thod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm 
- with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Dvadasi
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Dvadasi
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Trayodasi
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-08@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 22\nMahalaya Paksham day 11: Trayodasi (
- Krishna paksha).\nTrayodasi tithi: Wed 7 Oct\, 11:17 PM to Thu 8 Oct\, 10:
- 16 PM IST\nStar in the afternoon: Pooram.\n\nComputed with the Thirukanith
- am method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, con
- firm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Trayodasi
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Trayodasi
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pradosham
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-DTSTAMP:20261129T103051Z
-UID:pradosham28-2026-10-08@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Purattasi 22\nTrayodasi tithi: Wed 7 Oct\, 11:17 P
- M to Thu 8 Oct\, 10:16 PM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pradosham
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Pradosham
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mahalayam)
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-DTSTAMP:20261129T103051Z
-UID:mahalaya-2026-10-09@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 23\nMahalaya Paksham day 12: Chaturdasi 
- (Krishna paksha).\nChaturdasi tithi: Thu 8 Oct\, 10:16 PM to Fri 9 Oct\, 9
- :36 PM IST\nStar in the afternoon: Uthiram.\n\nComputed with the Thirukani
- tham method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, c
- onfirm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mah
- alayam)
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mahala
- yam)
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Amavasai – Tharpanam
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-DTSTAMP:20261129T103051Z
-UID:amavasai-2026-10-10@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 24\nMahalaya Amavasai – last day of Ma
- halaya Paksham\; tharpanam for all ancestors.\nAmavasai tithi: Fri 9 Oct\,
-  9:36 PM to Sat 10 Oct\, 9:20 PM IST\nTharpanam: do it in the afternoon (a
- parahna) while Amavasai tithi lasts.\n\nComputed with the Thirukanitham me
- thod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm 
- with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Amavasai – Tharpanam
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Amavasai – Tharpanam
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Navaratri begins
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-DTSTAMP:20261129T103051Z
-UID:navaratri-2026-10-11@tamil-brahmin-calendar
-CATEGORIES:Festival
-DESCRIPTION:Tamil date: Purattasi 25\nPrathamai tithi: Sat 10 Oct\, 9:20 P
- M to Sun 11 Oct\, 9:31 PM IST\n\nComputed with the Thirukanitham method (L
- ahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with yo
- ur family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Navaratri begins
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Navaratri begins
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Mahalaya Paksham ends – Shukla Prathamai
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-DTSTAMP:20261129T103051Z
-UID:mahalaya-end-2026-10-11@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 25\nSome families do the last Mahalaya t
- harpanam today (16-day tradition).\n\nComputed with the Thirukanitham meth
- od (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm wi
- th your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Mahalaya Paksham ends – Shukla Prathamai
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Mahalaya Paksham ends – Shukla Prathamai
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sashti viratham
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-DTSTAMP:20261129T103051Z
-UID:sashti-2026-10-16@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Purattasi 30\nSashti tithi: Fri 16 Oct\, 3:25 AM t
- o Sat 17 Oct\, 5:54 AM IST\n\nComputed with the Thirukanitham method (Lahi
- ri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with your 
- family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Sashti viratham
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Sashti viratham
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🪔 Aippasi masa pirappu – Sankramana tharpanam
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-DTSTAMP:20261129T103051Z
-UID:sank6-2026-10-17@tamil-brahmin-calendar
-CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Purattasi 31\nSun enters Thula rasi at Sat 17 Oct\
- , 7:51 PM IST (Vishu punyakalam).\nMasa pirappu tharpanam during the punya
- kalam around the transit.\nThe transit is at night\, so the punyakalam (an
- d tharpanam) falls on this day per the Dharmasindhu rule.\nAippasi 1 (Tami
- l month start) is Sun 18 Oct.\n\nComputed with the Thirukanitham method (L
- ahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with yo
- ur family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: 🪔 Aippasi masa pirappu – Sankramana tharpanam
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: 🪔 Aippasi masa pirappu – Sankramana tharpanam
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Saraswati Puja / Ayudha Puja
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-DTSTAMP:20261129T103051Z
-UID:saraswati-2026-10-20@tamil-brahmin-calendar
-CATEGORIES:Festival
-DESCRIPTION:Tamil date: Aippasi 3\nNavami tithi: Mon 19 Oct\, 10:52 AM to 
- Tue 20 Oct\, 12:50 PM IST\n\nComputed with the Thirukanitham method (Lahir
- i ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with your f
- amily vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Saraswati Puja / Ayudha Puja
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Saraswati Puja / Ayudha Puja
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vijayadasami
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-DTSTAMP:20261129T103051Z
-UID:vijayadasami-2026-10-20@tamil-brahmin-calendar
-CATEGORIES:Festival
-DESCRIPTION:Tamil date: Aippasi 3\nDasami tithi: Tue 20 Oct\, 12:50 PM to 
- Wed 21 Oct\, 2:12 PM IST\n\nComputed with the Thirukanitham method (Lahiri
-  ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with your fa
- mily vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Vijayadasami
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Vijayadasami
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ekadasi (Shukla paksha)
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-DTSTAMP:20261129T103051Z
-UID:ekadasi11-2026-10-22@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Aippasi 5\nEkadasi tithi: Wed 21 Oct\, 2:12 PM to 
- Thu 22 Oct\, 2:48 PM IST\nSmartha (grihastha) date.\n\nComputed with the T
- hirukanitham method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rit
- uals\, confirm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Ekadasi (Shukla paksha)
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Ekadasi (Shukla paksha)
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pradosham
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-DTSTAMP:20261129T103051Z
-UID:pradosham13-2026-10-23@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Aippasi 6\nTrayodasi tithi: Fri 23 Oct\, 2:36 PM t
- o Sat 24 Oct\, 1:37 PM IST\nPradosha kalam: about 2½ hours from sunset.\n
- \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
- martha rules. For rituals\, confirm with your family vadhyar or panchangam
- .
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pradosham
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Pradosham
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aippasi Pournami
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-DTSTAMP:20261129T103051Z
-UID:pournami-2026-10-25@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Aippasi 8\nPournami tithi: Sun 25 Oct\, 11:56 AM t
- o Mon 26 Oct\, 9:41 AM IST\n\nComputed with the Thirukanitham method (Lahi
- ri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with your 
- family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Aippasi Pournami
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Aippasi Pournami
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sankatahara Chaturthi
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-DTSTAMP:20261129T103051Z
-UID:sankatahara-2026-10-29@tamil-brahmin-calendar
-CATEGORIES:Vratam
-DESCRIPTION:Tamil date: Aippasi 12\nChaturthi tithi: Thu 29 Oct\, 1:07 AM 
- to Thu 29 Oct\, 10:10 PM IST\nMoonrise: Thu 29 Oct\, 8:39 PM IST\n\nComput
- ed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Smartha r
- ules. For rituals\, confirm with your family vadhyar or panchangam.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Sankatahara Chaturthi
-TRIGGER:-PT6H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Sankatahara Chaturthi
-TRIGGER:PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2026-11-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 19\nEkadasi tithi: Wed 4 Nov\, 11:03 AM to
@@ -561,14 +37,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2026-11-06@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 20\nTrayodasi tithi: Fri 6 Nov\, 10:31 AM 
- to Sat 7 Nov\, 10:48 AM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+ to Sat 7 Nov\, 10:48 AM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -585,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Deepavali
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:deepavali-2026-11-08@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aippasi 22\nNaraka Chaturdasi\; oil bath before su
@@ -609,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aippasi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2026-11-08@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aippasi 22\nAmavasai tithi: Sun 8 Nov\, 11:28 AM t
@@ -633,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:Soora Samharam (Skanda Sashti)
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:skanda-2026-11-15@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aippasi 29\nKanda Sashti festival concludes.\nSash
@@ -656,7 +132,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank7-2026-11-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aippasi 30\nSun enters Vrischika rasi at Mon 16 No
@@ -682,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2026-11-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 4\nEkadasi tithi: Fri 20 Nov\, 7:16 AM t
@@ -705,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2026-11-22@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 6\nTrayodasi tithi: Sun 22 Nov\, 4:56 AM
@@ -729,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Karthigai Deepam
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:deepam-2026-11-24@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Karthigai 8\nLight lamps in the evening.\nKrittika
@@ -752,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Karthigai Pournami
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2026-11-24@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 8\nPournami tithi: Mon 23 Nov\, 11:42 PM
@@ -775,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2026-11-27@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 11\nChaturthi tithi: Fri 27 Nov\, 9:49 A
@@ -798,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2026-12-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 18\nEkadasi tithi: Thu 3 Dec\, 11:04 PM 
@@ -821,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2026-12-06@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 20\nTrayodasi tithi: Sun 6 Dec\, 12:52 A
@@ -845,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2026-12-08@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 22\nAmavasai tithi: Tue 8 Dec\, 4:13 AM 
@@ -869,7 +345,7 @@ BEGIN:VEVENT
 SUMMARY:Subrahmanya Sashti
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:subsashti-2026-12-15@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Karthigai 29\nSashti tithi: Mon 14 Dec\, 7:16 PM t
@@ -892,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2026-12-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 29\nSashti tithi: Mon 14 Dec\, 7:16 PM t
@@ -915,7 +391,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Margazhi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank8-2026-12-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Margazhi 1\nSun enters Dhanus rasi at Wed 16 Dec\,
@@ -939,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Vaikunta Ekadasi
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vaikunta-2026-12-20@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 5\nShukla Ekadasi in Margazhi (Smartha da
@@ -962,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2026-12-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 5\nEkadasi tithi: Sat 19 Dec\, 10:09 PM t
@@ -985,14 +461,14 @@ BEGIN:VEVENT
 SUMMARY:Soma Pradosham
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2026-12-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 6\nTrayodasi tithi: Mon 21 Dec\, 5:36 PM 
- to Tue 22 Dec\, 2:24 PM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+ to Tue 22 Dec\, 2:24 PM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1009,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:Margazhi Pournami
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2026-12-23@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 8\nPournami tithi: Wed 23 Dec\, 10:47 AM 
@@ -1032,7 +508,7 @@ BEGIN:VEVENT
 SUMMARY:Arudra Darisanam (Thiruvathirai)
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:arudra-2026-12-24@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 9\nThiruvathirai nakshatram: Thu 24 Dec\,
@@ -1055,7 +531,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2026-12-26@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 11\nChaturthi tithi: Sat 26 Dec\, 8:05 PM
@@ -1078,7 +554,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-01-03@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 19\nEkadasi tithi: Sat 2 Jan\, 2:24 PM to
@@ -1101,7 +577,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-01-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 21\nTrayodasi tithi: Mon 4 Jan\, 6:16 PM 
@@ -1125,7 +601,7 @@ BEGIN:VEVENT
 SUMMARY:Hanumath Jayanthi
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:hanumat-2027-01-07@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 23\nTamil Hanumath Jayanthi: Margashirsha
@@ -1149,7 +625,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Margazhi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-01-07@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Margazhi 23\nAmavasai tithi: Wed 6 Jan\, 11:14 PM 
@@ -1173,7 +649,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-01-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 29\nSashti tithi: Wed 13 Jan\, 1:02 PM to
@@ -1196,7 +672,7 @@ BEGIN:VEVENT
 SUMMARY:Bhogi Pandigai
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:bhogi-2027-01-14@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 30\n\nComputed with the Thirukanitham met
@@ -1218,7 +694,7 @@ BEGIN:VEVENT
 SUMMARY:Thai Pongal
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pongal-2027-01-15@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 1\n\nComputed with the Thirukanitham method (
@@ -1240,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Thai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank9-2027-01-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Thai 1\nSun enters Makara rasi at Thu 14 Jan\, 9:1
@@ -1265,7 +741,7 @@ BEGIN:VEVENT
 SUMMARY:Mattu Pongal
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mattupongal-2027-01-16@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 2\n\nComputed with the Thirukanitham method (
@@ -1287,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-01-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 4\nEkadasi tithi: Mon 18 Jan\, 10:27 AM to Tu
@@ -1310,7 +786,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-01-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 6\nTrayodasi tithi: Wed 20 Jan\, 4:41 AM to T
@@ -1333,7 +809,7 @@ BEGIN:VEVENT
 SUMMARY:Thai Pournami
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-01-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 7\nPournami tithi: Thu 21 Jan\, 9:30 PM to Fr
@@ -1356,7 +832,7 @@ BEGIN:VEVENT
 SUMMARY:Thai Poosam
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:thaipoosam-2027-01-22@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 8\nPoosam nakshatram: Fri 22 Jan\, 10:25 AM t
@@ -1379,7 +855,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-01-25@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 11\nChaturthi tithi: Mon 25 Jan\, 8:10 AM to 
@@ -1402,7 +878,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-02-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 19\nEkadasi tithi: Mon 1 Feb\, 8:41 AM to Tue
@@ -1425,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-02-03@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 20\nTrayodasi tithi: Wed 3 Feb\, 1:50 PM to T
@@ -1448,7 +924,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Thai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-02-06@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Thai 23\nThai Amavasai – one of the three most i
@@ -1473,7 +949,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-02-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 29\nSashti tithi: Fri 12 Feb\, 3:18 AM to Sat
@@ -1496,7 +972,7 @@ BEGIN:VEVENT
 SUMMARY:Ratha Saptami
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:rathasaptami-2027-02-13@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Masi 1\nSaptami tithi: Sat 13 Feb\, 2:59 AM to Sun
@@ -1519,7 +995,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Masi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank10-2027-02-13@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Masi 1\nSun enters Kumbha rasi at Sat 13 Feb\, 10:
@@ -1543,7 +1019,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-02-17@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 5\nEkadasi tithi: Tue 16 Feb\, 8:19 PM to Wed
@@ -1566,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-02-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 6\nTrayodasi tithi: Thu 18 Feb\, 2:28 PM to F
@@ -1589,7 +1065,7 @@ BEGIN:VEVENT
 SUMMARY:Masi Magam
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:masimagam-2027-02-20@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Masi 8\nMagam nakshatram: Sat 20 Feb\, 4:07 PM to 
@@ -1612,7 +1088,7 @@ BEGIN:VEVENT
 SUMMARY:Masi Pournami
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-02-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 8\nPournami tithi: Sat 20 Feb\, 8:00 AM to Su
@@ -1635,7 +1111,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-02-24@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 12\nChaturthi tithi: Tue 23 Feb\, 9:49 PM to 
@@ -1658,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-03-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 20\nEkadasi tithi: Wed 3 Mar\, 4:44 AM to Thu
@@ -1681,7 +1157,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-03-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 21\nTrayodasi tithi: Fri 5 Mar\, 9:54 AM to S
@@ -1704,7 +1180,7 @@ BEGIN:VEVENT
 SUMMARY:Maha Shivaratri
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:shivaratri-2027-03-06@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Masi 22\nNight-long worship\; Chaturdasi at midnig
@@ -1727,7 +1203,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Masi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-03-07@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Masi 23\nAmavasai tithi: Sun 7 Mar\, 1:46 PM to Mo
@@ -1751,7 +1227,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-03-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 29\nSashti tithi: Sat 13 Mar\, 1:55 PM to Sun
@@ -1774,7 +1250,7 @@ BEGIN:VEVENT
 SUMMARY:Karadaiyan Nombu
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:karadaiyan-2027-03-15@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Panguni 1\nMasi ends and Panguni begins at Mon 15 
@@ -1797,7 +1273,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Panguni masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank11-2027-03-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Panguni 1\nSun enters Meena rasi at Mon 15 Mar\, 7
@@ -1821,7 +1297,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-03-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 4\nEkadasi tithi: Thu 18 Mar\, 4:21 AM to 
@@ -1844,14 +1320,14 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-03-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 6\nTrayodasi tithi: Fri 19 Mar\, 11:17 PM 
- to Sat 20 Mar\, 8:45 PM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+ to Sat 20 Mar\, 8:45 PM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1868,7 +1344,7 @@ BEGIN:VEVENT
 SUMMARY:Panguni Pournami
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-03-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 7\nPournami tithi: Sun 21 Mar\, 6:22 PM to
@@ -1891,7 +1367,7 @@ BEGIN:VEVENT
 SUMMARY:Panguni Uthiram
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:panguniuthiram-2027-03-22@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Panguni 8\nUthiram nakshatram: Sun 21 Mar\, 10:07 
@@ -1914,7 +1390,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-03-25@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 11\nChaturthi tithi: Thu 25 Mar\, 12:38 PM
@@ -1937,7 +1413,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-04-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 19\nEkadasi tithi: Fri 2 Apr\, 12:45 AM to
@@ -1960,13 +1436,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-04-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 21\nTrayodasi tithi: Sun 4 Apr\, 4:27 AM t
- o Mon 5 Apr\, 5:23 AM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ o Mon 5 Apr\, 5:23 AM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1983,7 +1460,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Panguni Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-04-06@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Panguni 23\nAmavasai tithi: Tue 6 Apr\, 5:40 AM to
@@ -2007,7 +1484,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-04-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 29\nSashti tithi: Sun 11 Apr\, 9:40 PM to 
@@ -2030,7 +1507,7 @@ BEGIN:VEVENT
 SUMMARY:Tamil Puthandu (Tamil New Year)
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:puthandu-2027-04-14@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 1\n\nComputed with the Thirukanitham met
@@ -2052,7 +1529,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Chithirai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank0-2027-04-14@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Chithirai 1\nSun enters Mesha rasi at Wed 14 Apr\,
@@ -2076,7 +1553,7 @@ BEGIN:VEVENT
 SUMMARY:Sri Rama Navami
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ramanavami-2027-04-15@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 2\nNavami tithi: Wed 14 Apr\, 3:24 PM to
@@ -2099,7 +1576,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-04-17@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 4\nEkadasi tithi: Fri 16 Apr\, 11:22 AM 
@@ -2122,7 +1599,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-04-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 5\nTrayodasi tithi: Sun 18 Apr\, 7:42 AM
@@ -2146,7 +1623,7 @@ BEGIN:VEVENT
 SUMMARY:Chitra Pournami
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:chitrapournami-2027-04-20@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 7\nPournami tithi: Tue 20 Apr\, 4:51 AM 
@@ -2169,7 +1646,7 @@ BEGIN:VEVENT
 SUMMARY:Chithirai Pournami
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-04-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 7\nPournami tithi: Tue 20 Apr\, 4:51 AM 
@@ -2192,7 +1669,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-04-24@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 11\nChaturthi tithi: Sat 24 Apr\, 4:21 A
@@ -2215,7 +1692,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-05-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 19\nEkadasi tithi: Sat 1 May\, 6:54 PM t
@@ -2238,14 +1715,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-05-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 21\nTrayodasi tithi: Mon 3 May\, 8:04 PM
-  to Tue 4 May\, 7:31 PM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+  to Tue 4 May\, 7:31 PM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2262,7 +1739,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Chithirai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-05-06@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Chithirai 23\nAmavasai tithi: Wed 5 May\, 6:17 PM 
@@ -2286,7 +1763,7 @@ BEGIN:VEVENT
 SUMMARY:Akshaya Thiruthiyai
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:akshaya-2027-05-09@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 26\nTritiyai tithi: Sat 8 May\, 11:43 AM
@@ -2309,7 +1786,7 @@ BEGIN:VEVENT
 SUMMARY:Adi Sankara Jayanthi
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankarajayanthi-2027-05-10@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 27\nPanchami tithi: Mon 10 May\, 6:23 AM
@@ -2332,7 +1809,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-05-11@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 28\nSashti tithi: Tue 11 May\, 3:48 AM t
@@ -2355,14 +1832,14 @@ BEGIN:VEVENT
 SUMMARY:🪔 Vaikasi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank1-2027-05-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Vaikasi 1\nSun enters Rishabha rasi at Sat 15 May\
- , 12:19 PM IST (Vishnupathi punyakalam).\nMasa pirappu tharpanam during th
- e punyakalam around the transit.\n\nComputed with the Thirukanitham method
-  (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm with
-  your family vadhyar or panchangam.
+DESCRIPTION:Tamil date: Vaikasi 1\nSun enters Rishabha rasi at Sat 15 May
+ \, 12:19 PM IST (Vishnupathi punyakalam).\nMasa pirappu tharpanam during t
+ he punyakalam around the transit.\n\nComputed with the Thirukanitham metho
+ d (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm wit
+ h your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2379,7 +1856,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-05-16@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 2\nEkadasi tithi: Sat 15 May\, 6:18 PM to 
@@ -2402,7 +1879,7 @@ BEGIN:VEVENT
 SUMMARY:Soma Pradosham
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-05-17@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 3\nTrayodasi tithi: Mon 17 May\, 4:28 PM t
@@ -2426,7 +1903,7 @@ BEGIN:VEVENT
 SUMMARY:Vaikasi Pournami
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-05-19@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 5\nPournami tithi: Wed 19 May\, 4:03 PM to
@@ -2449,7 +1926,7 @@ BEGIN:VEVENT
 SUMMARY:Vaikasi Visakam
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vaikasivisakam-2027-05-20@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Vaikasi 6\nVisakam nakshatram: Wed 19 May\, 12:19 
@@ -2472,7 +1949,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-05-23@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 9\nChaturthi tithi: Sun 23 May\, 8:42 PM t
@@ -2495,7 +1972,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-06-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 18\nEkadasi tithi: Mon 31 May\, 10:02 AM t
@@ -2518,13 +1995,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-06-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 19\nTrayodasi tithi: Wed 2 Jun\, 8:29 AM t
- o Thu 3 Jun\, 6:35 AM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ o Thu 3 Jun\, 6:35 AM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2541,7 +2019,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Vaikasi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-06-04@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Vaikasi 21\nAmavasai tithi: Fri 4 Jun\, 4:05 AM to
@@ -2565,7 +2043,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-06-09@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 26\nSashti tithi: Wed 9 Jun\, 9:35 AM to T
@@ -2588,7 +2066,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-06-14@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 31\nEkadasi tithi: Mon 14 Jun\, 2:12 AM to
@@ -2611,16 +2089,16 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aani masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank2-2027-06-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
-DESCRIPTION:Tamil date: Vaikasi 32\nSun enters Mithuna rasi at Tue 15 Jun\
- , 6:55 PM IST (Shadasheethi punyakalam).\nMasa pirappu tharpanam during th
- e punyakalam around the transit.\nThe transit is at night\, so the punyaka
- lam (and tharpanam) falls on this day per the Dharmasindhu rule.\nAani 1 (
- Tamil month start) is Wed 16 Jun.\n\nComputed with the Thirukanitham metho
- d (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm wit
- h your family vadhyar or panchangam.
+DESCRIPTION:Tamil date: Vaikasi 32\nSun enters Mithuna rasi at Tue 15 Jun
+ \, 6:55 PM IST (Shadasheethi punyakalam).\nMasa pirappu tharpanam during t
+ he punyakalam around the transit.\nThe transit is at night\, so the punyak
+ alam (and tharpanam) falls on this day per the Dharmasindhu rule.\nAani 1 
+ (Tamil month start) is Wed 16 Jun.\n\nComputed with the Thirukanitham meth
+ od (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm wi
+ th your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2637,7 +2115,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-06-16@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 1\nTrayodasi tithi: Wed 16 Jun\, 2:31 AM to T
@@ -2660,7 +2138,7 @@ BEGIN:VEVENT
 SUMMARY:Aani Pournami
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-06-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 3\nPournami tithi: Fri 18 Jun\, 4:35 AM to Sa
@@ -2683,7 +2161,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-06-22@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 7\nChaturthi tithi: Tue 22 Jun\, 1:07 PM to W
@@ -2706,7 +2184,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-06-30@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 15\nEkadasi tithi: Tue 29 Jun\, 10:04 PM to W
@@ -2729,7 +2207,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-07-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 16\nTrayodasi tithi: Thu 1 Jul\, 6:15 PM to F
@@ -2752,7 +2230,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aani Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-07-03@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aani 18\nAmavasai tithi: Sat 3 Jul\, 12:06 PM to S
@@ -2776,7 +2254,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-07-08@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 23\nSashti tithi: Thu 8 Jul\, 4:07 PM to Fri 
@@ -2799,7 +2277,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-07-14@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 29\nEkadasi tithi: Tue 13 Jul\, 12:09 PM to W
@@ -2822,7 +2300,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-07-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 30\nTrayodasi tithi: Thu 15 Jul\, 2:40 PM to 
@@ -2845,7 +2323,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aadi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank3-2027-07-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aani 31\nSun enters Kataka rasi at Sat 17 Jul\, 5:
@@ -2871,7 +2349,7 @@ BEGIN:VEVENT
 SUMMARY:Aadi Pournami
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-07-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 2\nPournami tithi: Sat 17 Jul\, 6:48 PM to Su
@@ -2894,7 +2372,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-07-22@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 6\nChaturthi tithi: Thu 22 Jul\, 4:47 AM to F
@@ -2917,7 +2395,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-07-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 13\nEkadasi tithi: Thu 29 Jul\, 7:34 AM to Fr
@@ -2940,13 +2418,14 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-07-31@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 15\nTrayodasi tithi: Sat 31 Jul\, 2:18 AM to 
- Sat 31 Jul\, 10:58 PM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ Sat 31 Jul\, 10:58 PM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2963,7 +2442,7 @@ BEGIN:VEVENT
 SUMMARY:🌑 Surya grahanam (solar eclipse) – Grahana tharpanam
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:grahanam-solar-2027-08-02@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aadi 17\nVisible in Chennai: Mon 2 Aug\, 4:02 PM t
@@ -2990,7 +2469,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aadi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-08-02@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aadi 17\nAadi Amavasai – one of the three most i
@@ -3015,7 +2494,7 @@ BEGIN:VEVENT
 SUMMARY:Aadi Perukku
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:aadiperukku-2027-08-03@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 18\n\nComputed with the Thirukanitham method 
@@ -3037,16 +2516,16 @@ BEGIN:VEVENT
 SUMMARY:Avani Avittam (Yajur Upakarma)
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:upakarma-2027-08-06@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 21\nYajur Veda upakarma – change of poonal.
   Upakarma dates follow special rules\; confirm with your vadhyar.\nShravan
  a Pournami has a sankramanam/grahanam on it this year\, so upakarma moves 
- to Hastham star day.\nPournami tithi: Mon 16 Aug\, 10:29 AM to Tue 17 Aug\
- , 12:58 PM IST\n\nComputed with the Thirukanitham method (Lahiri ayanamsa)
-  for Chennai\, Smartha rules. For rituals\, confirm with your family vadhy
- ar or panchangam.
+ to Hastham star day.\nPournami tithi: Mon 16 Aug\, 10:29 AM to Tue 17 Aug
+ \, 12:58 PM IST\n\nComputed with the Thirukanitham method (Lahiri ayanamsa
+ ) for Chennai\, Smartha rules. For rituals\, confirm with your family vadh
+ yar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3063,7 +2542,7 @@ BEGIN:VEVENT
 SUMMARY:Gayatri Japam
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:gayatri-2027-08-07@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 22\nDay after Yajur Upakarma: Gayatri japam (
@@ -3086,7 +2565,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-08-07@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 22\nSashti tithi: Sat 7 Aug\, 12:23 AM to Sat
@@ -3109,7 +2588,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-08-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 27\nEkadasi tithi: Thu 12 Aug\, 12:59 AM to F
@@ -3132,7 +2611,7 @@ BEGIN:VEVENT
 SUMMARY:Varalakshmi Vratam
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:varalakshmi-2027-08-13@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 28\nFriday before Shravana Pournami.\n\nCompu
@@ -3154,7 +2633,7 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-08-14@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 29\nTrayodasi tithi: Sat 14 Aug\, 5:21 AM to 
@@ -3177,7 +2656,7 @@ BEGIN:VEVENT
 SUMMARY:Aadi Pournami
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-08-16@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 31\nPournami tithi: Mon 16 Aug\, 10:29 AM to 
@@ -3200,7 +2679,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Avani masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank4-2027-08-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 1\nSun enters Simha rasi at Tue 17 Aug\, 2:1
@@ -3224,7 +2703,7 @@ BEGIN:VEVENT
 SUMMARY:Maha Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-08-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 4\nChaturthi tithi: Fri 20 Aug\, 6:53 PM to 
@@ -3247,7 +2726,7 @@ BEGIN:VEVENT
 SUMMARY:Gokulashtami (Krishna Jayanthi)
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:gokulashtami-2027-08-25@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Avani 9\nAshtami tithi: Tue 24 Aug\, 8:25 PM to We
@@ -3270,7 +2749,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-08-28@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 12\nEkadasi tithi: Fri 27 Aug\, 3:25 PM to S
@@ -3293,13 +2772,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-08-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 13\nTrayodasi tithi: Sun 29 Aug\, 9:36 AM to
-  Mon 30 Aug\, 6:13 AM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+  Mon 30 Aug\, 6:13 AM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3316,7 +2796,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Avani Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-08-31@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 15\nAmavasai tithi: Tue 31 Aug\, 2:41 AM to 
@@ -3340,7 +2820,7 @@ BEGIN:VEVENT
 SUMMARY:Vinayagar Chathurthi
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vinayagar-2027-09-04@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Avani 19\nChaturthi tithi: Fri 3 Sep\, 2:19 PM to 
@@ -3363,7 +2843,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-09-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 20\nSashti tithi: Sun 5 Sep\, 11:17 AM to Mo
@@ -3386,7 +2866,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-09-11@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 26\nEkadasi tithi: Fri 10 Sep\, 5:00 PM to S
@@ -3409,14 +2889,14 @@ BEGIN:VEVENT
 SUMMARY:Soma Pradosham
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-09-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 28\nTrayodasi tithi: Sun 12 Sep\, 10:13 PM t
- o Tue 14 Sep\, 12:40 AM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+ o Tue 14 Sep\, 12:40 AM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3433,7 +2913,7 @@ BEGIN:VEVENT
 SUMMARY:Avani Pournami
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-09-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 30\nPournami tithi: Wed 15 Sep\, 2:48 AM to 
@@ -3456,7 +2936,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Prathamai
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 31\nMahalaya Paksham day 1: Prathamai (Krish
@@ -3480,7 +2960,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Dvitiyai
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 1\nMahalaya Paksham day 2: Dvitiyai (Kri
@@ -3504,7 +2984,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Purattasi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank5-2027-09-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 1\nSun enters Kanya rasi at Fri 17 Sep\,
@@ -3528,7 +3008,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Tritiyai
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-18@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 2\nMahalaya Paksham day 3: Tritiyai (Kri
@@ -3552,7 +3032,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Chaturthi
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-19@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 3\nMahalaya Paksham day 4: Chaturthi (Kr
@@ -3576,7 +3056,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-09-19@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 3\nChaturthi tithi: Sun 19 Sep\, 7:09 AM
@@ -3599,7 +3079,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Panchami (Mahabharani)
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-20@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 4\nMahalaya Paksham day 5: Panchami (Kri
@@ -3623,7 +3103,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Sashti
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-21@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 5\nMahalaya Paksham day 6: Sashti (Krish
@@ -3647,7 +3127,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Saptami
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-22@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 6\nMahalaya Paksham day 7: Saptami (Kris
@@ -3671,7 +3151,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-23@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 7\nMahalaya Paksham day 8: Ashtami (Kris
@@ -3695,7 +3175,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Navami
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-24@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 8\nMahalaya Paksham day 9: Navami (Krish
@@ -3719,7 +3199,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Dasami
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-25@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 9\nMahalaya Paksham day 10: Dasami (Kris
@@ -3743,7 +3223,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Ekadasi
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-26@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 10\nMahalaya Paksham day 11: Ekadasi (Kr
@@ -3767,7 +3247,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-09-26@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 10\nEkadasi tithi: Sat 25 Sep\, 10:31 PM
@@ -3790,7 +3270,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Dvadasi
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-27@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 11\nMahalaya Paksham day 12: Dvadasi (Kr
@@ -3814,14 +3294,14 @@ BEGIN:VEVENT
 SUMMARY:Soma Pradosham
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-09-27@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 11\nTrayodasi tithi: Mon 27 Sep\, 4:55 P
  M to Tue 28 Sep\, 1:55 PM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3839,7 +3319,7 @@ SUMMARY:🪔 Mahalaya Paksham – Trayodasi + Chaturdasi (Sastrahata Mahal
  ayam)
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2027-09-28@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 12\nMahalaya Paksham day 13: Trayodasi +
@@ -3866,15 +3346,15 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-09-29@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 13\nMahalaya Amavasai – last day of Ma
- halaya Paksham\; tharpanam for all ancestors.\nAmavasai tithi: Wed 29 Sep\
- , 10:55 AM to Thu 30 Sep\, 8:06 AM IST\nTharpanam: do it in the afternoon 
- (aparahna) while Amavasai tithi lasts.\n\nComputed with the Thirukanitham 
- method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confir
- m with your family vadhyar or panchangam.
+ halaya Paksham\; tharpanam for all ancestors.\nAmavasai tithi: Wed 29 Sep
+ \, 10:55 AM to Thu 30 Sep\, 8:06 AM IST\nTharpanam: do it in the afternoon
+  (aparahna) while Amavasai tithi lasts.\n\nComputed with the Thirukanitham
+  method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confi
+ rm with your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -3891,7 +3371,7 @@ BEGIN:VEVENT
 SUMMARY:Navaratri begins
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:navaratri-2027-09-30@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Purattasi 14\nPrathamai tithi: Thu 30 Sep\, 8:06 A
@@ -3914,7 +3394,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham ends – Shukla Prathamai
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-end-2027-09-30@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 14\nSome families do the last Mahalaya t
@@ -3937,7 +3417,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-10-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 19\nSashti tithi: Tue 5 Oct\, 1:36 AM to
@@ -3960,7 +3440,7 @@ BEGIN:VEVENT
 SUMMARY:Saraswati Puja / Ayudha Puja
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:saraswati-2027-10-09@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Purattasi 23\nNavami tithi: Fri 8 Oct\, 6:28 AM to
@@ -3983,7 +3463,7 @@ BEGIN:VEVENT
 SUMMARY:Vijayadasami
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vijayadasami-2027-10-09@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Purattasi 23\nDasami tithi: Sat 9 Oct\, 9:02 AM to
@@ -4006,7 +3486,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271012
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-10-11@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 25\nEkadasi tithi: Sun 10 Oct\, 11:41 AM
@@ -4029,14 +3509,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-10-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 26\nTrayodasi tithi: Tue 12 Oct\, 4:14 P
  M to Wed 13 Oct\, 5:48 PM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4053,7 +3533,7 @@ BEGIN:VEVENT
 SUMMARY:Purattasi Pournami
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-10-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 29\nPournami tithi: Thu 14 Oct\, 6:49 PM
@@ -4076,7 +3556,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aippasi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank6-2027-10-18@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aippasi 1\nSun enters Thula rasi at Mon 18 Oct\, 2
@@ -4101,7 +3581,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-10-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 1\nChaturthi tithi: Mon 18 Oct\, 5:52 PM t
@@ -4124,7 +3604,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-10-25@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 8\nEkadasi tithi: Mon 25 Oct\, 5:40 AM to 
@@ -4147,7 +3627,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-10-27@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 10\nTrayodasi tithi: Wed 27 Oct\, 1:03 AM 
@@ -4171,14 +3651,14 @@ BEGIN:VEVENT
 SUMMARY:Deepavali
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:deepavali-2027-10-28@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aippasi 11\nNaraka Chaturdasi\; oil bath before su
  nrise.\nChaturdasi tithi: Wed 27 Oct\, 10:50 PM to Thu 28 Oct\, 8:48 PM IS
- T\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ T\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4195,7 +3675,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aippasi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-10-29@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aippasi 12\nAmavasai tithi: Thu 28 Oct\, 8:48 PM t
@@ -4219,7 +3699,7 @@ BEGIN:VEVENT
 SUMMARY:Soora Samharam (Skanda Sashti)
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:skanda-2027-11-04@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aippasi 18\nKanda Sashti festival concludes.\nSash
@@ -4242,7 +3722,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-11-10@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 24\nEkadasi tithi: Tue 9 Nov\, 7:35 AM to 
@@ -4265,14 +3745,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-11-11@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 25\nTrayodasi tithi: Thu 11 Nov\, 10:07 AM
   to Fri 12 Nov\, 10:21 AM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4289,7 +3769,7 @@ BEGIN:VEVENT
 SUMMARY:Aippasi Pournami
 DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271114
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-11-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 27\nPournami tithi: Sat 13 Nov\, 9:55 AM t
@@ -4312,7 +3792,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank7-2027-11-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 1\nSun enters Vrischika rasi at Wed 17 N
@@ -4337,7 +3817,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-11-17@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 1\nChaturthi tithi: Wed 17 Nov\, 3:42 AM
@@ -4360,7 +3840,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-11-24@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 8\nEkadasi tithi: Tue 23 Nov\, 1:45 PM t
@@ -4383,14 +3863,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-11-25@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 9\nTrayodasi tithi: Thu 25 Nov\, 10:51 A
  M to Fri 26 Nov\, 9:48 AM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4407,7 +3887,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20271127
 DTEND;VALUE=DATE:20271128
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-11-27@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 11\nAmavasai tithi: Sat 27 Nov\, 9:07 AM
@@ -4431,7 +3911,7 @@ BEGIN:VEVENT
 SUMMARY:Subrahmanya Sashti
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:subsashti-2027-12-03@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Karthigai 17\nSashti tithi: Fri 3 Dec\, 4:13 PM to
@@ -4454,7 +3934,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2027-12-03@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 17\nSashti tithi: Fri 3 Dec\, 4:13 PM to
@@ -4477,7 +3957,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2027-12-09@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 23\nEkadasi tithi: Thu 9 Dec\, 2:59 AM t
@@ -4500,7 +3980,7 @@ BEGIN:VEVENT
 SUMMARY:Karthigai Deepam
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271212
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:deepam-2027-12-11@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Karthigai 25\nLight lamps in the evening.\nKrittik
@@ -4523,14 +4003,14 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271212
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2027-12-11@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 25\nTrayodasi tithi: Sat 11 Dec\, 2:53 A
  M to Sun 12 Dec\, 1:43 AM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4547,7 +4027,7 @@ BEGIN:VEVENT
 SUMMARY:Karthigai Pournami
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2027-12-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 27\nPournami tithi: Sun 12 Dec\, 11:55 P
@@ -4570,7 +4050,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Margazhi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank8-2027-12-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Margazhi 1\nSun enters Dhanus rasi at Thu 16 Dec\,
@@ -4594,7 +4074,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2027-12-16@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 1\nChaturthi tithi: Thu 16 Dec\, 1:22 PM 
@@ -4617,7 +4097,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2027-12-23@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 8\nEkadasi tithi: Wed 22 Dec\, 11:41 PM t
@@ -4640,7 +4120,7 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2027-12-25@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 10\nTrayodasi tithi: Fri 24 Dec\, 11:08 P
@@ -4664,7 +4144,7 @@ BEGIN:VEVENT
 SUMMARY:Hanumath Jayanthi
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:hanumat-2027-12-27@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 12\nTamil Hanumath Jayanthi: Margashirsha
@@ -4688,7 +4168,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Margazhi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2027-12-27@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Margazhi 12\nAmavasai tithi: Mon 27 Dec\, 12:23 AM
@@ -4712,7 +4192,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280102
 DTEND;VALUE=DATE:20280103
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-01-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 18\nSashti tithi: Sun 2 Jan\, 1:40 PM to 
@@ -4735,7 +4215,7 @@ BEGIN:VEVENT
 SUMMARY:Vaikunta Ekadasi
 DTSTART;VALUE=DATE:20280108
 DTEND;VALUE=DATE:20280109
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vaikunta-2028-01-08@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 24\nShukla Ekadasi in Margazhi (Smartha d
@@ -4758,7 +4238,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280108
 DTEND;VALUE=DATE:20280109
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-01-08@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 24\nEkadasi tithi: Fri 7 Jan\, 8:30 PM to
@@ -4781,14 +4261,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-01-09@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 25\nTrayodasi tithi: Sun 9 Jan\, 5:56 PM 
- to Mon 10 Jan\, 3:36 PM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+ to Mon 10 Jan\, 3:36 PM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4805,13 +4285,13 @@ BEGIN:VEVENT
 SUMMARY:Arudra Darisanam (Thiruvathirai)
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:arudra-2028-01-11@tamil-brahmin-calendar
 CATEGORIES:Festival
-DESCRIPTION:Tamil date: Margazhi 27\nThiruvathirai nakshatram: Tue 11 Jan\
- , 12:15 AM to Tue 11 Jan\, 9:57 PM IST\n\nComputed with the Thirukanitham 
- method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confir
- m with your family vadhyar or panchangam.
+DESCRIPTION:Tamil date: Margazhi 27\nThiruvathirai nakshatram: Tue 11 Jan
+ \, 12:15 AM to Tue 11 Jan\, 9:57 PM IST\n\nComputed with the Thirukanitham
+  method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confi
+ rm with your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4828,7 +4308,7 @@ BEGIN:VEVENT
 SUMMARY:Margazhi Pournami
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-01-11@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 27\nPournami tithi: Tue 11 Jan\, 12:46 PM
@@ -4851,7 +4331,7 @@ BEGIN:VEVENT
 SUMMARY:Bhogi Pandigai
 DTSTART;VALUE=DATE:20280114
 DTEND;VALUE=DATE:20280115
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:bhogi-2028-01-14@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 30\n\nComputed with the Thirukanitham met
@@ -4873,7 +4353,7 @@ BEGIN:VEVENT
 SUMMARY:Thai Pongal
 DTSTART;VALUE=DATE:20280115
 DTEND;VALUE=DATE:20280116
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pongal-2028-01-15@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 1\n\nComputed with the Thirukanitham method (
@@ -4895,7 +4375,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Thai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280115
 DTEND;VALUE=DATE:20280116
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank9-2028-01-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Thai 1\nSun enters Makara rasi at Sat 15 Jan\, 3:2
@@ -4920,7 +4400,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280115
 DTEND;VALUE=DATE:20280116
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-01-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 1\nChaturthi tithi: Fri 14 Jan\, 11:17 PM to 
@@ -4943,7 +4423,7 @@ BEGIN:VEVENT
 SUMMARY:Mattu Pongal
 DTSTART;VALUE=DATE:20280116
 DTEND;VALUE=DATE:20280117
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mattupongal-2028-01-16@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 2\n\nComputed with the Thirukanitham method (
@@ -4965,7 +4445,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280122
 DTEND;VALUE=DATE:20280123
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-01-22@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 8\nEkadasi tithi: Fri 21 Jan\, 12:17 PM to Sa
@@ -4988,7 +4468,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280123
 DTEND;VALUE=DATE:20280124
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-01-23@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 9\nTrayodasi tithi: Sun 23 Jan\, 2:23 PM to M
@@ -5011,7 +4491,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Thai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-01-26@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Thai 12\nThai Amavasai – one of the three most i
@@ -5036,7 +4516,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280201
 DTEND;VALUE=DATE:20280202
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-02-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 18\nSashti tithi: Tue 1 Feb\, 9:28 AM to Wed 
@@ -5059,7 +4539,7 @@ BEGIN:VEVENT
 SUMMARY:Ratha Saptami
 DTSTART;VALUE=DATE:20280203
 DTEND;VALUE=DATE:20280204
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:rathasaptami-2028-02-03@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 20\nSaptami tithi: Wed 2 Feb\, 11:13 AM to Th
@@ -5082,7 +4562,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280207
 DTEND;VALUE=DATE:20280208
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-02-07@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 24\nEkadasi tithi: Sun 6 Feb\, 11:18 AM to Mo
@@ -5105,7 +4585,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280208
 DTEND;VALUE=DATE:20280209
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-02-08@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 25\nTrayodasi tithi: Tue 8 Feb\, 6:52 AM to W
@@ -5128,7 +4608,7 @@ BEGIN:VEVENT
 SUMMARY:Thai Poosam
 DTSTART;VALUE=DATE:20280209
 DTEND;VALUE=DATE:20280210
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:thaipoosam-2028-02-09@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Thai 26\nPoosam nakshatram: Wed 9 Feb\, 6:50 AM to
@@ -5151,7 +4631,7 @@ BEGIN:VEVENT
 SUMMARY:Thai Pournami
 DTSTART;VALUE=DATE:20280210
 DTEND;VALUE=DATE:20280211
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-02-10@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Thai 27\nPournami tithi: Thu 10 Feb\, 12:17 AM to 
@@ -5174,7 +4654,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Masi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280213
 DTEND;VALUE=DATE:20280214
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank10-2028-02-13@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Masi 1\nSun enters Kumbha rasi at Sun 13 Feb\, 4:2
@@ -5198,7 +4678,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280213
 DTEND;VALUE=DATE:20280214
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-02-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 1\nChaturthi tithi: Sun 13 Feb\, 9:40 AM to M
@@ -5221,7 +4701,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280220
 DTEND;VALUE=DATE:20280221
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-02-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 8\nEkadasi tithi: Sun 20 Feb\, 3:48 AM to Mon
@@ -5244,13 +4724,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280222
 DTEND;VALUE=DATE:20280223
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-02-22@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 10\nTrayodasi tithi: Tue 22 Feb\, 8:08 AM to 
- Wed 23 Feb\, 10:44 AM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ Wed 23 Feb\, 10:44 AM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -5267,7 +4748,7 @@ BEGIN:VEVENT
 SUMMARY:Maha Shivaratri
 DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:shivaratri-2028-02-23@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Masi 11\nNight-long worship\; Chaturdasi at midnig
@@ -5291,7 +4772,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Masi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280224
 DTEND;VALUE=DATE:20280225
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-02-24@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Masi 12\nAmavasai tithi: Thu 24 Feb\, 1:27 PM to F
@@ -5317,7 +4798,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280302
 DTEND;VALUE=DATE:20280303
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-03-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 19\nSashti tithi: Thu 2 Mar\, 1:56 AM to Fri 
@@ -5340,7 +4821,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280307
 DTEND;VALUE=DATE:20280308
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-03-07@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 24\nEkadasi tithi: Mon 6 Mar\, 11:01 PM to Tu
@@ -5363,7 +4844,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280308
 DTEND;VALUE=DATE:20280309
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-03-08@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 25\nTrayodasi tithi: Wed 8 Mar\, 5:27 PM to T
@@ -5386,7 +4867,7 @@ BEGIN:VEVENT
 SUMMARY:Masi Magam
 DTSTART;VALUE=DATE:20280310
 DTEND;VALUE=DATE:20280311
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:masimagam-2028-03-10@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Masi 27\nMagam nakshatram: Thu 9 Mar\, 12:22 PM to
@@ -5409,7 +4890,7 @@ BEGIN:VEVENT
 SUMMARY:Masi Pournami
 DTSTART;VALUE=DATE:20280310
 DTEND;VALUE=DATE:20280311
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-03-10@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 27\nPournami tithi: Fri 10 Mar\, 10:21 AM to 
@@ -5432,7 +4913,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280313
 DTEND;VALUE=DATE:20280314
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-03-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Masi 30\nChaturthi tithi: Mon 13 Mar\, 8:39 PM to 
@@ -5455,7 +4936,7 @@ BEGIN:VEVENT
 SUMMARY:Karadaiyan Nombu
 DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280315
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:karadaiyan-2028-03-14@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Panguni 1\nMasi ends and Panguni begins at Tue 14 
@@ -5478,7 +4959,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Panguni masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280315
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank11-2028-03-14@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Panguni 1\nSun enters Meena rasi at Tue 14 Mar\, 1
@@ -5502,7 +4983,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280321
 DTEND;VALUE=DATE:20280322
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-03-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 8\nEkadasi tithi: Mon 20 Mar\, 9:36 PM to 
@@ -5525,14 +5006,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280323
 DTEND;VALUE=DATE:20280324
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-03-23@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 10\nTrayodasi tithi: Thu 23 Mar\, 2:56 AM 
- to Fri 24 Mar\, 5:33 AM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+ to Fri 24 Mar\, 5:33 AM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -5549,7 +5030,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Panguni Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280325
 DTEND;VALUE=DATE:20280326
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-03-25@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Panguni 12\nAmavasai tithi: Sat 25 Mar\, 7:57 AM t
@@ -5573,7 +5054,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-03-31@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 18\nSashti tithi: Fri 31 Mar\, 2:35 PM to 
@@ -5596,7 +5077,7 @@ BEGIN:VEVENT
 SUMMARY:Sri Rama Navami
 DTSTART;VALUE=DATE:20280403
 DTEND;VALUE=DATE:20280404
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ramanavami-2028-04-03@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Panguni 21\nNavami tithi: Mon 3 Apr\, 12:00 PM to 
@@ -5619,7 +5100,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280405
 DTEND;VALUE=DATE:20280406
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-04-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 23\nEkadasi tithi: Wed 5 Apr\, 7:46 AM to 
@@ -5642,7 +5123,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280407
 DTEND;VALUE=DATE:20280408
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-04-07@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 25\nTrayodasi tithi: Fri 7 Apr\, 1:52 AM t
@@ -5666,7 +5147,7 @@ BEGIN:VEVENT
 SUMMARY:Panguni Uthiram
 DTSTART;VALUE=DATE:20280408
 DTEND;VALUE=DATE:20280409
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:panguniuthiram-2028-04-08@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Panguni 26\nUthiram nakshatram: Fri 7 Apr\, 4:57 P
@@ -5689,7 +5170,7 @@ BEGIN:VEVENT
 SUMMARY:Panguni Pournami
 DTSTART;VALUE=DATE:20280408
 DTEND;VALUE=DATE:20280409
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-04-08@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 26\nPournami tithi: Sat 8 Apr\, 7:11 PM to
@@ -5712,7 +5193,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280412
 DTEND;VALUE=DATE:20280413
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-04-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Panguni 30\nChaturthi tithi: Wed 12 Apr\, 8:36 AM 
@@ -5735,7 +5216,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Chithirai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280413
 DTEND;VALUE=DATE:20280414
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank0-2028-04-13@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Panguni 31\nSun enters Mesha rasi at Thu 13 Apr\, 
@@ -5761,7 +5242,7 @@ BEGIN:VEVENT
 SUMMARY:Tamil Puthandu (Tamil New Year)
 DTSTART;VALUE=DATE:20280414
 DTEND;VALUE=DATE:20280415
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:puthandu-2028-04-14@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 1\n\nComputed with the Thirukanitham met
@@ -5783,7 +5264,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280420
 DTEND;VALUE=DATE:20280421
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-04-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 7\nEkadasi tithi: Wed 19 Apr\, 4:14 PM t
@@ -5806,14 +5287,14 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20280422
 DTEND;VALUE=DATE:20280423
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-04-22@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 9\nTrayodasi tithi: Fri 21 Apr\, 9:04 PM
   to Sat 22 Apr\, 10:56 PM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -5830,7 +5311,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Chithirai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280424
 DTEND;VALUE=DATE:20280425
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-04-24@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Chithirai 11\nAmavasai tithi: Mon 24 Apr\, 12:21 A
@@ -5854,7 +5335,7 @@ BEGIN:VEVENT
 SUMMARY:Akshaya Thiruthiyai
 DTSTART;VALUE=DATE:20280427
 DTEND;VALUE=DATE:20280428
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:akshaya-2028-04-27@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 14\nTritiyai tithi: Thu 27 Apr\, 1:47 AM
@@ -5877,7 +5358,7 @@ BEGIN:VEVENT
 SUMMARY:Adi Sankara Jayanthi
 DTSTART;VALUE=DATE:20280429
 DTEND;VALUE=DATE:20280430
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankarajayanthi-2028-04-29@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 16\nPanchami tithi: Sat 29 Apr\, 12:47 A
@@ -5900,7 +5381,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280430
 DTEND;VALUE=DATE:20280501
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-04-30@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 17\nSashti tithi: Sat 29 Apr\, 11:48 PM 
@@ -5923,7 +5404,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280506
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-05-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 22\nEkadasi tithi: Thu 4 May\, 2:13 PM t
@@ -5946,14 +5427,14 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20280506
 DTEND;VALUE=DATE:20280507
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-05-06@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 23\nTrayodasi tithi: Sat 6 May\, 8:48 AM
-  to Sun 7 May\, 6:05 AM IST\nPradosha kalam: about 2½ hours from sunset.\
- n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, 
- Smartha rules. For rituals\, confirm with your family vadhyar or panchanga
- m.
+  to Sun 7 May\, 6:05 AM IST\nPradosha kalam: about 2½ hours from sunset.
+ \n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\,
+  Smartha rules. For rituals\, confirm with your family vadhyar or panchang
+ am.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -5970,7 +5451,7 @@ BEGIN:VEVENT
 SUMMARY:Chitra Pournami
 DTSTART;VALUE=DATE:20280508
 DTEND;VALUE=DATE:20280509
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:chitrapournami-2028-05-08@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Chithirai 25\nPournami tithi: Mon 8 May\, 3:33 AM 
@@ -5993,7 +5474,7 @@ BEGIN:VEVENT
 SUMMARY:Chithirai Pournami
 DTSTART;VALUE=DATE:20280508
 DTEND;VALUE=DATE:20280509
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-05-08@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 25\nPournami tithi: Mon 8 May\, 3:33 AM 
@@ -6016,7 +5497,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280512
 DTEND;VALUE=DATE:20280513
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-05-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Chithirai 29\nChaturthi tithi: Thu 11 May\, 9:52 P
@@ -6039,7 +5520,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Vaikasi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280514
 DTEND;VALUE=DATE:20280515
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank1-2028-05-14@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Chithirai 31\nSun enters Rishabha rasi at Sun 14 M
@@ -6065,7 +5546,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280520
 DTEND;VALUE=DATE:20280521
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-05-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 6\nEkadasi tithi: Fri 19 May\, 10:11 AM to
@@ -6088,7 +5569,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280521
 DTEND;VALUE=DATE:20280522
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-05-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 7\nTrayodasi tithi: Sun 21 May\, 1:19 PM t
@@ -6112,7 +5593,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Vaikasi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280523
 DTEND;VALUE=DATE:20280524
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-05-23@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Vaikasi 9\nAmavasai tithi: Tue 23 May\, 2:10 PM to
@@ -6136,7 +5617,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280529
 DTEND;VALUE=DATE:20280530
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-05-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 15\nSashti tithi: Mon 29 May\, 6:26 AM to 
@@ -6159,7 +5640,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280603
 DTEND;VALUE=DATE:20280604
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-06-03@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 20\nEkadasi tithi: Fri 2 Jun\, 7:32 PM to 
@@ -6182,13 +5663,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280604
 DTEND;VALUE=DATE:20280605
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-06-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 21\nTrayodasi tithi: Sun 4 Jun\, 3:29 PM t
- o Mon 5 Jun\, 1:49 PM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ o Mon 5 Jun\, 1:49 PM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -6205,7 +5687,7 @@ BEGIN:VEVENT
 SUMMARY:Vaikasi Visakam
 DTSTART;VALUE=DATE:20280605
 DTEND;VALUE=DATE:20280606
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vaikasivisakam-2028-06-05@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Vaikasi 22\nVisakam nakshatram: Mon 5 Jun\, 1:45 A
@@ -6228,7 +5710,7 @@ BEGIN:VEVENT
 SUMMARY:Vaikasi Pournami
 DTSTART;VALUE=DATE:20280606
 DTEND;VALUE=DATE:20280607
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-06-06@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 23\nPournami tithi: Tue 6 Jun\, 12:30 PM t
@@ -6251,7 +5733,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280610
 DTEND;VALUE=DATE:20280611
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-06-10@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Vaikasi 27\nChaturthi tithi: Sat 10 Jun\, 12:32 PM
@@ -6274,7 +5756,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aani masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280615
 DTEND;VALUE=DATE:20280616
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank2-2028-06-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aani 1\nSun enters Mithuna rasi at Thu 15 Jun\, 1:
@@ -6299,7 +5781,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280618
 DTEND;VALUE=DATE:20280619
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-06-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 4\nEkadasi tithi: Sun 18 Jun\, 2:27 AM to Mon
@@ -6322,7 +5804,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280620
 DTEND;VALUE=DATE:20280621
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-06-20@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 6\nTrayodasi tithi: Tue 20 Jun\, 3:21 AM to W
@@ -6345,7 +5827,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aani Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280622
 DTEND;VALUE=DATE:20280623
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-06-22@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aani 8\nAmavasai tithi: Thu 22 Jun\, 1:38 AM to Th
@@ -6369,7 +5851,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280627
 DTEND;VALUE=DATE:20280628
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-06-27@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 13\nSashti tithi: Tue 27 Jun\, 11:39 AM to We
@@ -6392,7 +5874,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280702
 DTEND;VALUE=DATE:20280703
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-07-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 18\nEkadasi tithi: Sun 2 Jul\, 1:14 AM to Mon
@@ -6415,7 +5897,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280704
 DTEND;VALUE=DATE:20280705
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-07-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 20\nTrayodasi tithi: Mon 3 Jul\, 11:17 PM to 
@@ -6438,7 +5920,7 @@ BEGIN:VEVENT
 SUMMARY:🌑 Chandra grahanam (lunar eclipse) – Grahana tharpanam
 DTSTART;VALUE=DATE:20280706
 DTEND;VALUE=DATE:20280707
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:grahanam-lunar-2028-07-06@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aani 22\nVisible in Chennai: Thu 6 Jul\, 10:38 PM 
@@ -6465,7 +5947,7 @@ BEGIN:VEVENT
 SUMMARY:Aani Pournami
 DTSTART;VALUE=DATE:20280706
 DTEND;VALUE=DATE:20280707
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-07-06@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 22\nPournami tithi: Wed 5 Jul\, 11:04 PM to T
@@ -6488,7 +5970,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280710
 DTEND;VALUE=DATE:20280711
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-07-10@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aani 26\nChaturthi tithi: Mon 10 Jul\, 4:18 AM to 
@@ -6511,7 +5993,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aadi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280716
 DTEND;VALUE=DATE:20280717
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank3-2028-07-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aadi 1\nSun enters Kataka rasi at Sun 16 Jul\, 12:
@@ -6535,7 +6017,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280718
 DTEND;VALUE=DATE:20280719
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-07-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 3\nEkadasi tithi: Mon 17 Jul\, 4:46 PM to Tue
@@ -6558,7 +6040,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280719
 DTEND;VALUE=DATE:20280720
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-07-19@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 4\nTrayodasi tithi: Wed 19 Jul\, 3:22 PM to T
@@ -6581,7 +6063,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aadi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280721
 DTEND;VALUE=DATE:20280722
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-07-21@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aadi 6\nAadi Amavasai – one of the three most im
@@ -6606,7 +6088,7 @@ BEGIN:VEVENT
 SUMMARY:🌑 Surya grahanam (solar eclipse) – Grahana tharpanam
 DTSTART;VALUE=DATE:20280722
 DTEND;VALUE=DATE:20280723
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:grahanam-solar-2028-07-22@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aadi 7\nVisible in Chennai: Sat 22 Jul\, 6:22 AM t
@@ -6633,7 +6115,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280726
 DTEND;VALUE=DATE:20280727
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-07-26@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 11\nSashti tithi: Wed 26 Jul\, 4:46 PM to Thu
@@ -6656,7 +6138,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280801
 DTEND;VALUE=DATE:20280802
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-08-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 17\nEkadasi tithi: Mon 31 Jul\, 8:49 AM to Tu
@@ -6679,7 +6161,7 @@ BEGIN:VEVENT
 SUMMARY:Aadi Perukku
 DTSTART;VALUE=DATE:20280802
 DTEND;VALUE=DATE:20280803
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:aadiperukku-2028-08-02@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 18\n\nComputed with the Thirukanitham method 
@@ -6701,7 +6183,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280802
 DTEND;VALUE=DATE:20280803
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-08-02@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 18\nTrayodasi tithi: Wed 2 Aug\, 9:24 AM to T
@@ -6724,7 +6206,7 @@ BEGIN:VEVENT
 SUMMARY:Varalakshmi Vratam
 DTSTART;VALUE=DATE:20280804
 DTEND;VALUE=DATE:20280805
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:varalakshmi-2028-08-04@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 20\nFriday before Shravana Pournami.\n\nCompu
@@ -6746,7 +6228,7 @@ BEGIN:VEVENT
 SUMMARY:Aadi Pournami
 DTSTART;VALUE=DATE:20280804
 DTEND;VALUE=DATE:20280805
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-08-04@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 20\nPournami tithi: Fri 4 Aug\, 11:51 AM to S
@@ -6769,7 +6251,7 @@ BEGIN:VEVENT
 SUMMARY:Avani Avittam (Yajur Upakarma)
 DTSTART;VALUE=DATE:20280805
 DTEND;VALUE=DATE:20280806
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:upakarma-2028-08-05@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 21\nYajur Veda upakarma – change of poonal.
@@ -6793,7 +6275,7 @@ BEGIN:VEVENT
 SUMMARY:Gayatri Japam
 DTSTART;VALUE=DATE:20280806
 DTEND;VALUE=DATE:20280807
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:gayatri-2028-08-06@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 22\nDay after Yajur Upakarma: Gayatri japam (
@@ -6816,7 +6298,7 @@ BEGIN:VEVENT
 SUMMARY:Maha Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280809
 DTEND;VALUE=DATE:20280810
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-08-09@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 25\nChaturthi tithi: Tue 8 Aug\, 8:30 PM to W
@@ -6839,7 +6321,7 @@ BEGIN:VEVENT
 SUMMARY:Gokulashtami (Krishna Jayanthi)
 DTSTART;VALUE=DATE:20280813
 DTEND;VALUE=DATE:20280814
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:gokulashtami-2028-08-13@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aadi 29\nAshtami tithi: Sun 13 Aug\, 4:43 AM to Mo
@@ -6862,7 +6344,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Avani masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280816
 DTEND;VALUE=DATE:20280817
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank4-2028-08-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aadi 32\nSun enters Simha rasi at Wed 16 Aug\, 8:2
@@ -6888,7 +6370,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280816
 DTEND;VALUE=DATE:20280817
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-08-16@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aadi 32\nEkadasi tithi: Wed 16 Aug\, 5:12 AM to Th
@@ -6911,13 +6393,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280818
 DTEND;VALUE=DATE:20280819
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-08-18@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 2\nTrayodasi tithi: Fri 18 Aug\, 1:43 AM to 
- Fri 18 Aug\, 11:00 PM IST\nPradosha kalam: about 2½ hours from sunset.\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ Fri 18 Aug\, 11:00 PM IST\nPradosha kalam: about 2½ hours from sunset.\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -6934,7 +6417,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Avani Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280820
 DTEND;VALUE=DATE:20280821
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-08-20@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 4\nAmavasai tithi: Sat 19 Aug\, 7:47 PM to S
@@ -6958,7 +6441,7 @@ BEGIN:VEVENT
 SUMMARY:Vinayagar Chathurthi
 DTSTART;VALUE=DATE:20280823
 DTEND;VALUE=DATE:20280824
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vinayagar-2028-08-23@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Avani 7\nChaturthi tithi: Wed 23 Aug\, 5:10 AM to 
@@ -6981,7 +6464,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280825
 DTEND;VALUE=DATE:20280826
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-08-25@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 9\nSashti tithi: Thu 24 Aug\, 11:10 PM to Fr
@@ -7004,7 +6487,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280830
 DTEND;VALUE=DATE:20280831
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-08-30@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 14\nEkadasi tithi: Tue 29 Aug\, 7:31 PM to W
@@ -7027,7 +6510,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20280901
 DTEND;VALUE=DATE:20280902
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-09-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 16\nTrayodasi tithi: Thu 31 Aug\, 10:31 PM t
@@ -7051,7 +6534,7 @@ BEGIN:VEVENT
 SUMMARY:Avani Pournami
 DTSTART;VALUE=DATE:20280903
 DTEND;VALUE=DATE:20280904
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-09-03@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 18\nPournami tithi: Sun 3 Sep\, 2:52 AM to M
@@ -7074,7 +6557,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Prathamai
 DTSTART;VALUE=DATE:20280904
 DTEND;VALUE=DATE:20280905
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-04@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 19\nMahalaya Paksham day 1: Prathamai (Krish
@@ -7098,7 +6581,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Dvitiyai
 DTSTART;VALUE=DATE:20280905
 DTEND;VALUE=DATE:20280906
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-05@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 20\nMahalaya Paksham day 2: Dvitiyai (Krishn
@@ -7122,7 +6605,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Tritiyai
 DTSTART;VALUE=DATE:20280906
 DTEND;VALUE=DATE:20280907
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-06@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 21\nMahalaya Paksham day 3: Tritiyai (Krishn
@@ -7146,7 +6629,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Chaturthi
 DTSTART;VALUE=DATE:20280907
 DTEND;VALUE=DATE:20280908
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-07@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 22\nMahalaya Paksham day 4: Chaturthi (Krish
@@ -7170,7 +6653,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20280907
 DTEND;VALUE=DATE:20280908
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-09-07@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 22\nChaturthi tithi: Thu 7 Sep\, 12:26 PM to
@@ -7193,7 +6676,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Panchami
 DTSTART;VALUE=DATE:20280908
 DTEND;VALUE=DATE:20280909
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-08@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 23\nMahalaya Paksham day 5: Panchami (Krishn
@@ -7217,7 +6700,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Panchami (Mahabharani)
 DTSTART;VALUE=DATE:20280909
 DTEND;VALUE=DATE:20280910
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-09@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 24\nMahalaya Paksham day 6: Panchami (Krishn
@@ -7241,7 +6724,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Sashti
 DTSTART;VALUE=DATE:20280910
 DTEND;VALUE=DATE:20280911
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-10@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 25\nMahalaya Paksham day 7: Sashti (Krishna 
@@ -7265,7 +6748,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Saptami
 DTSTART;VALUE=DATE:20280911
 DTEND;VALUE=DATE:20280912
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-11@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 26\nMahalaya Paksham day 8: Saptami (Krishna
@@ -7289,7 +6772,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Ashtami (Madhyashtami)
 DTSTART;VALUE=DATE:20280912
 DTEND;VALUE=DATE:20280913
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-12@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 27\nMahalaya Paksham day 9: Ashtami (Krishna
@@ -7313,14 +6796,14 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Navami
 DTSTART;VALUE=DATE:20280913
 DTEND;VALUE=DATE:20280914
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-13@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 28\nMahalaya Paksham day 10: Navami (Krishna
-  paksha).\nNavami tithi: Tue 12 Sep\, 6:10 PM to Wed 13 Sep\, 5:25 PM IST\
- nStar in the afternoon: Thiruvathirai.\n\nComputed with the Thirukanitham 
- method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confir
- m with your family vadhyar or panchangam.
+  paksha).\nNavami tithi: Tue 12 Sep\, 6:10 PM to Wed 13 Sep\, 5:25 PM IST
+ \nStar in the afternoon: Thiruvathirai.\n\nComputed with the Thirukanitham
+  method (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confi
+ rm with your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -7337,14 +6820,14 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Dasami
 DTSTART;VALUE=DATE:20280914
 DTEND;VALUE=DATE:20280915
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-14@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 29\nMahalaya Paksham day 11: Dasami (Krishna
-  paksha).\nDasami tithi: Wed 13 Sep\, 5:25 PM to Thu 14 Sep\, 3:55 PM IST\
- nStar in the afternoon: Punarpoosam.\n\nComputed with the Thirukanitham me
- thod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm 
- with your family vadhyar or panchangam.
+  paksha).\nDasami tithi: Wed 13 Sep\, 5:25 PM to Thu 14 Sep\, 3:55 PM IST
+ \nStar in the afternoon: Punarpoosam.\n\nComputed with the Thirukanitham m
+ ethod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm
+  with your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -7361,7 +6844,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Ekadasi + Dvadasi
 DTSTART;VALUE=DATE:20280915
 DTEND;VALUE=DATE:20280916
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 30\nMahalaya Paksham day 12: Ekadasi + Dvada
@@ -7386,7 +6869,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20280915
 DTEND;VALUE=DATE:20280916
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-09-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 30\nEkadasi tithi: Thu 14 Sep\, 3:55 PM to F
@@ -7409,7 +6892,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Trayodasi
 DTSTART;VALUE=DATE:20280916
 DTEND;VALUE=DATE:20280917
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 31\nMahalaya Paksham day 13: Trayodasi (Kris
@@ -7433,7 +6916,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Purattasi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20280916
 DTEND;VALUE=DATE:20280917
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank5-2028-09-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Avani 31\nSun enters Kanya rasi at Sat 16 Sep\, 8:
@@ -7459,7 +6942,7 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20280916
 DTEND;VALUE=DATE:20280917
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-09-16@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Avani 31\nTrayodasi tithi: Sat 16 Sep\, 10:51 AM t
@@ -7483,7 +6966,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham – Chaturdasi (Sastrahata Mahalayam)
 DTSTART;VALUE=DATE:20280917
 DTEND;VALUE=DATE:20280918
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-2028-09-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 1\nMahalaya Paksham day 14: Chaturdasi (
@@ -7509,7 +6992,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20280918
 DTEND;VALUE=DATE:20280919
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-09-18@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 2\nMahalaya Amavasai – last day of Mah
@@ -7534,7 +7017,7 @@ BEGIN:VEVENT
 SUMMARY:Navaratri begins
 DTSTART;VALUE=DATE:20280919
 DTEND;VALUE=DATE:20280920
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:navaratri-2028-09-19@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Purattasi 3\nPrathamai tithi: Mon 18 Sep\, 11:53 P
@@ -7557,7 +7040,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Mahalaya Paksham ends – Shukla Prathamai
 DTSTART;VALUE=DATE:20280919
 DTEND;VALUE=DATE:20280920
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:mahalaya-end-2028-09-19@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Purattasi 3\nSome families do the last Mahalaya th
@@ -7580,7 +7063,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20280923
 DTEND;VALUE=DATE:20280924
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-09-23@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 7\nSashti tithi: Sat 23 Sep\, 8:12 AM to
@@ -7603,7 +7086,7 @@ BEGIN:VEVENT
 SUMMARY:Saraswati Puja / Ayudha Puja
 DTSTART;VALUE=DATE:20280927
 DTEND;VALUE=DATE:20280928
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:saraswati-2028-09-27@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Purattasi 11\nNavami tithi: Tue 26 Sep\, 6:58 AM t
@@ -7626,7 +7109,7 @@ BEGIN:VEVENT
 SUMMARY:Vijayadasami
 DTSTART;VALUE=DATE:20280927
 DTEND;VALUE=DATE:20280928
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vijayadasami-2028-09-27@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Purattasi 11\nDasami tithi: Wed 27 Sep\, 8:09 AM t
@@ -7649,7 +7132,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20280929
 DTEND;VALUE=DATE:20280930
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-09-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 13\nEkadasi tithi: Thu 28 Sep\, 9:55 AM 
@@ -7672,7 +7155,7 @@ BEGIN:VEVENT
 SUMMARY:Sani Pradosham
 DTSTART;VALUE=DATE:20280930
 DTEND;VALUE=DATE:20281001
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-09-30@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 14\nTrayodasi tithi: Sat 30 Sep\, 2:34 P
@@ -7696,7 +7179,7 @@ BEGIN:VEVENT
 SUMMARY:Purattasi Pournami
 DTSTART;VALUE=DATE:20281003
 DTEND;VALUE=DATE:20281004
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-10-03@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 17\nPournami tithi: Mon 2 Oct\, 7:34 PM 
@@ -7719,7 +7202,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20281007
 DTEND;VALUE=DATE:20281008
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-10-07@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 21\nChaturthi tithi: Sat 7 Oct\, 3:35 AM
@@ -7742,7 +7225,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20281014
 DTEND;VALUE=DATE:20281015
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-10-14@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 28\nEkadasi tithi: Sat 14 Oct\, 1:13 AM 
@@ -7765,14 +7248,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20281015
 DTEND;VALUE=DATE:20281016
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-10-15@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Purattasi 29\nTrayodasi tithi: Sun 15 Oct\, 7:17 P
  M to Mon 16 Oct\, 3:45 PM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -7789,7 +7272,7 @@ BEGIN:VEVENT
 SUMMARY:Deepavali
 DTSTART;VALUE=DATE:20281017
 DTEND;VALUE=DATE:20281018
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:deepavali-2028-10-17@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aippasi 1\nNaraka Chaturdasi\; oil bath before sun
@@ -7813,7 +7296,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aippasi Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20281017
 DTEND;VALUE=DATE:20281018
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-10-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aippasi 1\nAmavasai tithi: Tue 17 Oct\, 12:05 PM t
@@ -7837,7 +7320,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Aippasi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20281017
 DTEND;VALUE=DATE:20281018
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank6-2028-10-17@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Aippasi 1\nSun enters Thula rasi at Tue 17 Oct\, 8
@@ -7861,7 +7344,7 @@ BEGIN:VEVENT
 SUMMARY:Soora Samharam (Skanda Sashti)
 DTSTART;VALUE=DATE:20281023
 DTEND;VALUE=DATE:20281024
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:skanda-2028-10-23@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Aippasi 7\nKanda Sashti festival concludes.\nSasht
@@ -7884,7 +7367,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20281029
 DTEND;VALUE=DATE:20281030
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-10-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 13\nEkadasi tithi: Sat 28 Oct\, 3:47 AM to
@@ -7907,7 +7390,7 @@ BEGIN:VEVENT
 SUMMARY:Soma Pradosham
 DTSTART;VALUE=DATE:20281030
 DTEND;VALUE=DATE:20281031
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-10-30@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 14\nTrayodasi tithi: Mon 30 Oct\, 8:51 AM 
@@ -7931,7 +7414,7 @@ BEGIN:VEVENT
 SUMMARY:Aippasi Pournami
 DTSTART;VALUE=DATE:20281101
 DTEND;VALUE=DATE:20281102
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-11-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 16\nPournami tithi: Wed 1 Nov\, 1:08 PM to
@@ -7954,7 +7437,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20281105
 DTEND;VALUE=DATE:20281106
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-11-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 20\nChaturthi tithi: Sun 5 Nov\, 5:33 PM t
@@ -7977,7 +7460,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20281112
 DTEND;VALUE=DATE:20281113
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-11-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 27\nEkadasi tithi: Sun 12 Nov\, 9:31 AM to
@@ -8000,7 +7483,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20281114
 DTEND;VALUE=DATE:20281115
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-11-14@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Aippasi 29\nTrayodasi tithi: Tue 14 Nov\, 3:41 AM 
@@ -8024,7 +7507,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20281116
 DTEND;VALUE=DATE:20281117
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-11-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 1\nAmavasai tithi: Wed 15 Nov\, 9:34 PM 
@@ -8048,7 +7531,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20281116
 DTEND;VALUE=DATE:20281117
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank7-2028-11-16@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 1\nSun enters Vrischika rasi at Thu 16 N
@@ -8072,7 +7555,7 @@ BEGIN:VEVENT
 SUMMARY:Subrahmanya Sashti
 DTSTART;VALUE=DATE:20281121
 DTEND;VALUE=DATE:20281122
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:subsashti-2028-11-21@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Karthigai 6\nSashti tithi: Tue 21 Nov\, 1:34 PM to
@@ -8095,7 +7578,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20281121
 DTEND;VALUE=DATE:20281122
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-11-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 6\nSashti tithi: Tue 21 Nov\, 1:34 PM to
@@ -8118,7 +7601,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20281127
 DTEND;VALUE=DATE:20281128
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-11-27@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 12\nEkadasi tithi: Sun 26 Nov\, 11:59 PM
@@ -8141,14 +7624,14 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20281129
 DTEND;VALUE=DATE:20281130
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-11-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 14\nTrayodasi tithi: Wed 29 Nov\, 4:14 A
  M to Thu 30 Nov\, 5:42 AM IST\nPradosha kalam: about 2½ hours from sunset
- .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\
- , Smartha rules. For rituals\, confirm with your family vadhyar or panchan
- gam.
+ .\n\nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai
+ \, Smartha rules. For rituals\, confirm with your family vadhyar or pancha
+ ngam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -8165,7 +7648,7 @@ BEGIN:VEVENT
 SUMMARY:Karthigai Deepam
 DTSTART;VALUE=DATE:20281201
 DTEND;VALUE=DATE:20281202
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:deepam-2028-12-01@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Karthigai 16\nLight lamps in the evening.\nKrittik
@@ -8188,7 +7671,7 @@ BEGIN:VEVENT
 SUMMARY:Karthigai Pournami
 DTSTART;VALUE=DATE:20281201
 DTEND;VALUE=DATE:20281202
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-12-01@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 16\nPournami tithi: Fri 1 Dec\, 6:41 AM 
@@ -8211,7 +7694,7 @@ BEGIN:VEVENT
 SUMMARY:Sankatahara Chaturthi
 DTSTART;VALUE=DATE:20281205
 DTEND;VALUE=DATE:20281206
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sankatahara-2028-12-05@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 20\nChaturthi tithi: Tue 5 Dec\, 6:04 AM
@@ -8234,7 +7717,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Krishna paksha)
 DTSTART;VALUE=DATE:20281212
 DTEND;VALUE=DATE:20281213
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi26-2028-12-12@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 27\nEkadasi tithi: Mon 11 Dec\, 5:33 PM 
@@ -8257,7 +7740,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20281213
 DTEND;VALUE=DATE:20281214
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham28-2028-12-13@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Karthigai 28\nTrayodasi tithi: Wed 13 Dec\, 12:56 
@@ -8281,7 +7764,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Karthigai Amavasai – Tharpanam
 DTSTART;VALUE=DATE:20281215
 DTEND;VALUE=DATE:20281216
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:amavasai-2028-12-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 30\nAmavasai tithi: Fri 15 Dec\, 9:01 AM
@@ -8305,7 +7788,7 @@ BEGIN:VEVENT
 SUMMARY:🪔 Margazhi masa pirappu – Sankramana tharpanam
 DTSTART;VALUE=DATE:20281215
 DTEND;VALUE=DATE:20281216
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sank8-2028-12-15@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Karthigai 30\nSun enters Dhanus rasi at Fri 15 Dec
@@ -8331,7 +7814,7 @@ BEGIN:VEVENT
 SUMMARY:Hanumath Jayanthi
 DTSTART;VALUE=DATE:20281216
 DTEND;VALUE=DATE:20281217
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:hanumat-2028-12-16@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 1\nTamil Hanumath Jayanthi: Margashirsha 
@@ -8355,7 +7838,7 @@ BEGIN:VEVENT
 SUMMARY:Sashti viratham
 DTSTART;VALUE=DATE:20281221
 DTEND;VALUE=DATE:20281222
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:sashti-2028-12-21@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 6\nSashti tithi: Thu 21 Dec\, 9:23 AM to 
@@ -8378,13 +7861,14 @@ BEGIN:VEVENT
 SUMMARY:Vaikunta Ekadasi
 DTSTART;VALUE=DATE:20281227
 DTEND;VALUE=DATE:20281228
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:vaikunta-2028-12-27@tamil-brahmin-calendar
 CATEGORIES:Festival
 DESCRIPTION:Tamil date: Margazhi 12\nShukla Ekadasi in Margazhi (Smartha d
- ate).\nEkadasi tithi: Tue 26 Dec\, 8:56 PM to Wed 27 Dec\, 10:27 PM IST\n\
- nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, Sm
- artha rules. For rituals\, confirm with your family vadhyar or panchangam.
+ ate).\nEkadasi tithi: Tue 26 Dec\, 8:56 PM to Wed 27 Dec\, 10:27 PM IST\n
+ \nComputed with the Thirukanitham method (Lahiri ayanamsa) for Chennai\, S
+ martha rules. For rituals\, confirm with your family vadhyar or panchangam
+ .
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -8401,7 +7885,7 @@ BEGIN:VEVENT
 SUMMARY:Ekadasi (Shukla paksha)
 DTSTART;VALUE=DATE:20281227
 DTEND;VALUE=DATE:20281228
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:ekadasi11-2028-12-27@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 12\nEkadasi tithi: Tue 26 Dec\, 8:56 PM t
@@ -8424,7 +7908,7 @@ BEGIN:VEVENT
 SUMMARY:Pradosham
 DTSTART;VALUE=DATE:20281229
 DTEND;VALUE=DATE:20281230
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pradosham13-2028-12-29@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 14\nTrayodasi tithi: Thu 28 Dec\, 11:21 P
@@ -8448,13 +7932,13 @@ BEGIN:VEVENT
 SUMMARY:Arudra Darisanam (Thiruvathirai)
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:arudra-2028-12-31@tamil-brahmin-calendar
 CATEGORIES:Festival
-DESCRIPTION:Tamil date: Margazhi 16\nThiruvathirai nakshatram: Sun 31 Dec\
- , 5:16 AM to Mon 1 Jan\, 4:50 AM IST\n\nComputed with the Thirukanitham me
- thod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm 
- with your family vadhyar or panchangam.
+DESCRIPTION:Tamil date: Margazhi 16\nThiruvathirai nakshatram: Sun 31 Dec
+ \, 5:16 AM to Mon 1 Jan\, 4:50 AM IST\n\nComputed with the Thirukanitham m
+ ethod (Lahiri ayanamsa) for Chennai\, Smartha rules. For rituals\, confirm
+  with your family vadhyar or panchangam.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -8471,7 +7955,7 @@ BEGIN:VEVENT
 SUMMARY:🌑 Chandra grahanam (lunar eclipse) – Grahana tharpanam
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:grahanam-lunar-2028-12-31@tamil-brahmin-calendar
 CATEGORIES:Tharpanam
 DESCRIPTION:Tamil date: Margazhi 16\nVisible in Chennai: Sun 31 Dec\, 8:37
@@ -8499,7 +7983,7 @@ BEGIN:VEVENT
 SUMMARY:Margazhi Pournami
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
-DTSTAMP:20261129T103051Z
+DTSTAMP:20261201T162010Z
 UID:pournami-2028-12-31@tamil-brahmin-calendar
 CATEGORIES:Vratam
 DESCRIPTION:Tamil date: Margazhi 16\nPournami tithi: Sat 30 Dec\, 11:14 PM
