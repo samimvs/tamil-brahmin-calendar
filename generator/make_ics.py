@@ -20,7 +20,11 @@ CALS = {
     "festival": ("Tamil Brahmin – Festivals", "#C0392B", "Major Tamil Smartha festivals."),
     "vratam": ("Tamil Brahmin – Monthly vratams", "#2E86C1",
                "Ekadasi, Pradosham, Sankatahara Chaturthi, Sashti and Pournami."),
+    "daily": ("Tamil calendar – daily star", "#7D6608",
+              "Tamil date and nakshatram (star) for every day, with tithi and sunrise/sunset."),
 }
+NAMES = {"tharpanam": "Tharpanam", "festival": "Festivals", "vratam": "Vratams", "daily": "Daily star"}
+ORDER = ["tharpanam", "festival", "vratam", "daily"]
 
 
 def make_cal(name, color, desc):
@@ -48,6 +52,8 @@ def to_ievent(e, stamp):
     ev.add("transp", "TRANSPARENT")
     ev.add("categories", [e.category.capitalize()])
     ev.add("description", "\n".join(e.desc + ["", FOOTER]))
+    if e.category == "daily":
+        return ev  # daily entries never alert
     al = Alarm()
     al.add("action", "DISPLAY")
     al.add("description", f"Tomorrow: {e.title}")
@@ -65,26 +71,26 @@ def main(outdir="."):
     P = Panchangam(START, END)
     events = Builder(P, START, END).build()
     stamp = datetime.now(timezone.utc).replace(microsecond=0)
-    allc = make_cal("Tamil Brahmin Calendar", "#B8860B",
-                    "Tharpanam days, festivals and monthly vratams (Tamil Smartha, Thirukanitham, Chennai).")
-    per = {k: make_cal(*v) for k, v in CALS.items()}
-    for e in events:
-        per[e.category].add_component(to_ievent(e, stamp))
-        allc.add_component(to_ievent(e, stamp))
-    files = {"tamil-brahmin-all.ics": allc}
-    files.update({f"tamil-brahmin-{k}.ics": c for k, c in per.items()})
-    # Two-category combinations, so the page's filter can offer any mix as one feed.
-    names = {"tharpanam": "Tharpanam", "festival": "Festivals", "vratam": "Vratams"}
-    keys = list(CALS)
-    for i in range(len(keys)):
-        for j in range(i + 1, len(keys)):
-            a, b = keys[i], keys[j]
-            c = make_cal(f"Tamil Brahmin – {names[a]} + {names[b]}", CALS[a][1],
-                         f"{CALS[a][2]} {CALS[b][2]}")
+    # One feed per non-empty mix of categories, so the page's picker can offer any combination.
+    # The three original categories together keep the name "all" for existing subscribers.
+    from itertools import combinations
+    files = {}
+    for r in range(1, len(ORDER) + 1):
+        for combo in combinations(ORDER, r):
+            if combo == ("tharpanam", "festival", "vratam"):
+                fn, name = "tamil-brahmin-all.ics", "Tamil Brahmin Calendar"
+                desc = "Tharpanam days, festivals and monthly vratams (Tamil Smartha, Thirukanitham, Chennai)."
+            elif len(combo) == 1:
+                fn, (name, _, desc) = f"tamil-brahmin-{combo[0]}.ics", CALS[combo[0]]
+            else:
+                fn = "tamil-brahmin-" + "-".join(combo) + ".ics"
+                name = "Tamil Brahmin – " + " + ".join(NAMES[k] for k in combo)
+                desc = " ".join(CALS[k][2] for k in combo)
+            c = make_cal(name, CALS[combo[0]][1], desc)
             for e in events:
-                if e.category in (a, b):
+                if e.category in combo:
                     c.add_component(to_ievent(e, stamp))
-            files[f"tamil-brahmin-{a}-{b}.ics"] = c
+            files[fn] = c
     for fn, c in files.items():
         with open(f"{outdir}/{fn}", "wb") as f:
             f.write(c.to_ical())
@@ -92,11 +98,17 @@ def main(outdir="."):
     import json
     with open(f"{outdir}/events.json", "w") as f:
         json.dump([{"date": e.day.isoformat(), "title": e.title, "cat": e.category,
-                    "note": e.desc[1] if len(e.desc) > 1 else ""} for e in events],
+                    "note": e.desc[1] if len(e.desc) > 1 else ""} for e in events
+                   if e.category != "daily"],
+                  f, ensure_ascii=False, separators=(",", ":"))
+    with open(f"{outdir}/daily.json", "w") as f:
+        json.dump({e.day.isoformat(): [e.title] + e.desc for e in events if e.category == "daily"},
                   f, ensure_ascii=False, separators=(",", ":"))
     # review listing
     with open(f"{outdir}/tamil-brahmin-event-list.txt", "w") as f:
         for e in events:
+            if e.category == "daily":
+                continue
             f.write(f"{e.day.isoformat()} {e.day.strftime('%a')}  [{e.category}]  {e.title}\n")
     return events
 

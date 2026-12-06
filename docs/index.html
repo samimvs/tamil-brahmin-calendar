@@ -6,7 +6,7 @@
 <title>Tamil Brahmin calendar – tharpanam, festivals and vratams</title>
 <meta name="description" content="Free calendar feeds for Amavasai, masa pirappu and Mahalaya tharpanam, Tamil festivals and monthly vratams. Works with Apple and Google Calendar.">
 <style>
-  :root{--bg:#fbf7f0;--ink:#2b2118;--muted:#6b5d4f;--line:#e6dccd;--card:#fff;--accent:#9a5b13;--t:#B8860B;--f:#C0392B;--v:#2E86C1}
+  :root{--bg:#fbf7f0;--ink:#2b2118;--muted:#6b5d4f;--line:#e6dccd;--card:#fff;--accent:#9a5b13;--t:#B8860B;--f:#C0392B;--v:#2E86C1;--s:#7D6608}
   @media (prefers-color-scheme: dark){:root{--bg:#1b1612;--ink:#f1e9df;--muted:#b9a993;--line:#3a3028;--card:#241d18;--accent:#e0a458}}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -37,6 +37,10 @@
   .ev .t{font-size:15px}
   .ev .n{color:var(--muted);font-size:13px}
   button.more{margin-top:10px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+  .today{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:16px 20px;margin:0 0 14px}
+  .today .k{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .today .big{font-family:Georgia,serif;font-size:24px;margin:2px 0 4px}
+  .today .sub{color:var(--muted);font-size:14px}
   .note{font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
 </style>
 </head>
@@ -44,7 +48,13 @@
 <main>
   <div class="lamp" aria-hidden="true">🪔</div>
   <h1>Tamil Brahmin calendar</h1>
-  <p class="lead">Tharpanam days, festivals and monthly vratams in your phone's calendar, with reminders at 6 PM the evening before and 6 AM on the day. Subscribe once and the dates keep updating.</p>
+  <p class="lead">Tharpanam days, festivals, monthly vratams and the daily Tamil star in your phone's calendar, with reminders at 6 PM the evening before and 6 AM on the day. Subscribe once and the dates keep updating.</p>
+
+  <section class="today" id="today" hidden>
+    <div class="k">Today in Chennai</div>
+    <div class="big" id="today-big"></div>
+    <div class="sub" id="today-sub"></div>
+  </section>
 
   <section class="card">
     <h2>1. Choose what you want</h2>
@@ -59,6 +69,9 @@
       <label class="choice"><input type="checkbox" value="vratam">
         <div><b><i class="dot" style="background:var(--v)"></i>Monthly vratams</b>
         <span>Ekadasi, Pradosham, Sankatahara Chaturthi, Sashti, Pournami – about 7 a month</span></div></label>
+      <label class="choice"><input type="checkbox" value="daily" checked>
+        <div><b><i class="dot" style="background:var(--s)"></i>Daily Tamil calendar</b>
+        <span>Tamil date and star (nakshatram) on every day, with tithi and sunrise/sunset in the notes. No alerts.</span></div></label>
     </div>
     <h2>2. Add it to your calendar</h2>
     <div class="row" id="links"></div>
@@ -79,6 +92,7 @@
     <li><strong>Mac:</strong> in the subscription dialog, untick <strong>Remove: Alerts</strong>.</li>
     <li><strong>Google Calendar:</strong> Google ignores reminders in subscribed calendars. Open the calendar's settings and add your own notification. New dates can take up to a day to appear.</li>
     <li>Don't want reminders? Leave Remove Alerts on.</li>
+    <li>The daily Tamil calendar never sends reminders.</li>
   </ul>
 
   <h3>How dates are worked out</h3>
@@ -87,13 +101,14 @@
     <li>Amavasai tharpanam falls on the day Amavasai covers most of the afternoon. Close calls are noted in the event.</li>
     <li>Masa pirappu tharpanam is on the day of the sun's transit; night transits follow the traditional punyakalam rule.</li>
     <li>Mahalaya Paksham runs from Prathamai to the next Shukla Prathamai.</li>
+    <li>The daily star is the nakshatram at sunrise, as in Tamil panchangams. When it changes before sunset, both stars are shown (for example, "Swathi → Visakam").</li>
   </ul>
 
   <p class="note">Vakyam panchangams can put some dates a day later. For rituals, please confirm with your family vadhyar. <a href="tamil-brahmin-event-list.txt">See every date as a plain list</a>.</p>
 </main>
 <script>
-  const ORDER = ["tharpanam", "festival", "vratam"];
-  const COLOR = {tharpanam: "var(--t)", festival: "var(--f)", vratam: "var(--v)"};
+  const ORDER = ["tharpanam", "festival", "vratam", "daily"];
+  const COLOR = {tharpanam: "var(--t)", festival: "var(--f)", vratam: "var(--v)", daily: "var(--s)"};
   const base = new URL(".", location.href);
   const boxes = [...document.querySelectorAll(".choice input")];
   const links = document.getElementById("links");
@@ -105,7 +120,7 @@
   function selected() { return ORDER.filter(k => boxes.find(b => b.value === k).checked); }
 
   function feedFile(sel) {
-    if (sel.length === 3) return "tamil-brahmin-all.ics";
+    if (sel.join("-") === "tharpanam-festival-vratam") return "tamil-brahmin-all.ics";
     return "tamil-brahmin-" + sel.join("-") + ".ics";
   }
 
@@ -129,6 +144,7 @@
     const sel = selected();
     const today = new Date(); today.setHours(0, 0, 0, 0);
     const items = events.filter(e => sel.includes(e.cat) && new Date(e.date + "T00:00") >= today);
+    const onlyDaily = sel.length === 1 && sel[0] === "daily";
     list.innerHTML = items.slice(0, shown).map(e => {
       const d = new Date(e.date + "T00:00");
       const day = d.toLocaleDateString("en-IN", {day: "numeric", month: "short"});
@@ -136,13 +152,22 @@
       return `<div class="ev"><div class="d">${day}<small>${wk}</small></div>
         <div><div class="t"><i class="dot" style="background:${COLOR[e.cat]}"></i>${esc(e.title)}</div>
         <div class="n">${esc(e.note)}</div></div></div>`;
-    }).join("") || `<p class="muted">Nothing to show – pick a calendar above.</p>`;
+    }).join("") || `<p class="muted">${onlyDaily ? "The daily star appears on every day of your calendar – see today's above." : "Nothing to show – pick a calendar above."}</p>`;
     more.hidden = items.length <= shown;
   }
 
   boxes.forEach(b => b.addEventListener("change", () => { shown = 12; renderLinks(); renderList(); }));
   more.addEventListener("click", () => { shown += 24; renderList(); });
   renderLinks();
+  // Today's Tamil date and star
+  fetch("daily.json").then(r => r.json()).then(d => {
+    const t = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000); // IST
+    const key = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0");
+    const x = d[key]; if (!x) return;
+    document.getElementById("today-big").textContent = x[0];
+    document.getElementById("today-sub").innerHTML = x.slice(2, 4).map(esc).join("<br>");
+    document.getElementById("today").hidden = false;
+  }).catch(() => {});
   fetch("events.json").then(r => r.json()).then(d => { events = d; renderList(); })
     .catch(() => { list.innerHTML = `<p class="muted">Couldn't load the list. <a href="tamil-brahmin-event-list.txt">Open the plain list</a>.</p>`; more.hidden = true; });
 </script>

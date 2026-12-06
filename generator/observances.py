@@ -13,6 +13,25 @@ SANKRANTI_KIND = {0: "Vishu punyakalam", 6: "Vishu punyakalam",
                   8: "Shadasheethi punyakalam", 11: "Shadasheethi punyakalam"}
 
 
+TAMIL_YEARS = ["Prabhava", "Vibhava", "Sukla", "Pramodhoota", "Prajorpathi", "Aangirasa",
+               "Srimukha", "Bhava", "Yuva", "Dhaathu", "Eesvara", "Vehudhanya", "Pramathi",
+               "Vikrama", "Vishu", "Chitrabhanu", "Subhanu", "Dharana", "Parthiba", "Viya",
+               "Sarvajith", "Sarvadhari", "Virodhi", "Vikruthi", "Kara", "Nandhana", "Vijaya",
+               "Jaya", "Manmatha", "Dhunmukhi", "Hevilambi", "Vilambi", "Vikari", "Sarvari",
+               "Plava", "Subhakruthu", "Sobhakruthu", "Krodhi", "Visuvasu", "Parabhava",
+               "Plavanga", "Keelaka", "Saumya", "Sadharana", "Virodhikruthu", "Paridhabi",
+               "Pramadhisa", "Aanandha", "Rakshasa", "Nala", "Pingala", "Kalayukthi",
+               "Siddharthi", "Raudhri", "Dhunmathi", "Dhundhubhi", "Rudhrodhgari",
+               "Rakthakshi", "Krodhana", "Akshaya"]
+
+
+def tamil_year_start(P, d):
+    """Gregorian year in which the current Tamil year began (Chithirai 1)."""
+    m, n = P.tamil_date(d)
+    # Jan–Apr dates before Chithirai 1 still belong to the year that began last April.
+    return d.year - 1 if d.month <= 4 and m != 0 else d.year
+
+
 @dataclass
 class Event:
     day: date
@@ -341,7 +360,42 @@ class Builder:
                 f -= timedelta(days=1)
             self.add(f, "Varalakshmi Vratam", "festival", ["Friday before Shravana Pournami."], "varalakshmi")
 
+    # ---------------- daily Tamil calendar ----------------
+    def daily(self):
+        """One entry per day: Tamil date and the star at sunrise (the panchangam convention),
+        with tithi and timings in the notes. No alerts."""
+        P = self.P
+        d = self.start
+        while d <= self.end:
+            x = P.days[d]
+            sr, ss, nsr = x["sunrise"], x["sunset"], x["next_sunrise"]
+            m, n = P.tamil_date(d)
+            year = TAMIL_YEARS[(tamil_year_start(P, d) - 1987) % 60]
+            star = P.nak_interval_at(sr)
+            nxt = P.nak_interval_at(star.end + 1e-4)
+            tithi = P.tithi_interval_at(sr)
+            tnext = P.tithi_interval_at(tithi.end + 1e-4)
+            sname = NAKSHATRAS[star.num]
+            title = f"⭐ {sname}"
+            if star.end < ss:  # the star changes during daylight: show both
+                title += f" → {NAKSHATRAS[nxt.num]}"
+            title += f" · {TAMIL_MONTHS[m]} {n}"
+            desc = [f"{year} varusham, {TAMIL_MONTHS[m]} {n}"]
+            if star.end < nsr:
+                desc.append(f"Star: {sname} till {fmt(star.end)}, then {NAKSHATRAS[nxt.num]}")
+            else:
+                desc.append(f"Star: {sname} all day (till {fmt(star.end)})")
+            tn = f"{paksha(tithi.num)} {tithi_name(tithi.num)}"
+            if tithi.end < nsr:
+                desc.append(f"Tithi: {tn} till {fmt(tithi.end)}, then {tithi_name(tnext.num)}")
+            else:
+                desc.append(f"Tithi: {tn} all day (till {fmt(tithi.end)})")
+            desc.append(f"Sunrise {fmt(sr).split(', ')[1]} · Sunset {fmt(ss).split(', ')[1]} (Chennai)")
+            self.events.append(Event(d, title, "daily", desc, f"daily-{d.isoformat()}"))
+            d += timedelta(days=1)
+
     def build(self):
+        self.daily()
         self.amavasai()
         self.sankramanam()
         self.mahalaya()

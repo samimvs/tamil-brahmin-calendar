@@ -9,9 +9,10 @@ Free calendar feeds for Tamil Brahmin (Smartha) tharpanam days, festivals and mo
 | Tharpanam | Every Amavasai (Thai, Aadi and Mahalaya marked), masa pirappu (sankramanam) tharpanam, all Mahalaya Paksham days, and grahanam visible from Chennai |
 | Festivals | Pongal, Puthandu, Avani Avittam, Gayatri Japam, Varalakshmi Vratam, Vinayagar Chathurthi, Navaratri, Deepavali, Karthigai Deepam, Vaikunta Ekadasi and more |
 | Monthly vratams | Ekadasi (Smartha dates), Pradosham, Sankatahara Chaturthi, Sashti, Pournami |
+| Daily Tamil calendar | Every day shows the Tamil date and star (nakshatram), e.g. "⭐ Swathi → Visakam · Karthigai 20". Notes give the Tamil year, star and tithi end times, and sunrise/sunset. No alerts. |
 | Any mix | The page lets people tick what they want (for example, only tharpanam, or only festivals) and gives one subscribe link for that mix |
 
-Each event shows the Tamil date and the tithi, star or transit times in IST. Every event has two alerts: 6 PM the evening before and 6 AM on the day.
+Each event shows the Tamil date and the tithi, star or transit times in IST. Every tharpanam, festival and vratam has two alerts: 6 PM the evening before and 6 AM on the day. The daily Tamil calendar has none.
 
 ## How to subscribe
 
@@ -32,6 +33,7 @@ Subscribe to one mix only, or you'll see some events twice.
 - **Masa pirappu tharpanam:** the day of the sun's transit. Night transits follow the Dharmasindhu punyakalam rule (Makara → next day, Kataka → previous day).
 - **Mahalaya Paksham:** Prathamai to the next Shukla Prathamai, each day labelled by its afternoon tithi.
 - **Ekadasi:** Smartha grihastha rule.
+- **Daily star:** the nakshatram at sunrise, as in Tamil panchangams. If it changes before sunset, both are shown. Spot-checked against Drik Panchang (Chennai).
 - Festival dates were checked against Drik Panchang's Chennai Tamil festival lists for 2027 and 2028.
 
 Vakyam panchangams can put some dates a day later. For rituals, confirm with your family vadhyar.
