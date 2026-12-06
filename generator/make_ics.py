@@ -2,6 +2,8 @@
 import sys
 from datetime import date, datetime, timedelta, timezone
 
+from itertools import combinations
+
 from icalendar import Calendar, Event as IEvent, Alarm
 
 from engine import Panchangam
@@ -67,13 +69,47 @@ def to_ievent(e, stamp):
     return ev
 
 
+BASE_URL = "https://samimvs.github.io/tamil-brahmin-calendar/"
+
+
+def mobileconfig(combo):
+    import plistlib, uuid
+    ns = uuid.UUID("6f1c2a4e-9d3b-4b8e-a1f0-7c5d2e9b3a10")
+    payloads = []
+    for k in combo:
+        payloads.append({
+            "PayloadType": "com.apple.subscribedcalendar.account",
+            "PayloadVersion": 1,
+            "PayloadIdentifier": f"io.github.samimvs.tamilbrahmin.{k}",
+            "PayloadUUID": str(uuid.uuid5(ns, k)).upper(),
+            "PayloadDisplayName": CALS[k][0],
+            "SubCalAccountDescription": CALS[k][0],
+            "SubCalAccountHostName": f"{BASE_URL}tamil-brahmin-{k}.ics",
+            "SubCalAccountUseSSL": True,
+        })
+    key = "-".join(combo)
+    profile = {
+        "PayloadType": "Configuration",
+        "PayloadVersion": 1,
+        "PayloadIdentifier": f"io.github.samimvs.tamilbrahmin.profile.{key}",
+        "PayloadUUID": str(uuid.uuid5(ns, "profile-" + key)).upper(),
+        "PayloadDisplayName": "Tamil Brahmin Calendar",
+        "PayloadDescription": "Adds these Tamil Brahmin calendars as separate subscribed calendars: "
+                              + ", ".join(NAMES[k] for k in combo)
+                              + ". Show or hide each one in the Calendar app.",
+        "PayloadOrganization": "samimvs.github.io/tamil-brahmin-calendar",
+        "PayloadRemovalDisallowed": False,
+        "PayloadContent": payloads,
+    }
+    return plistlib.dumps(profile)
+
+
 def main(outdir="."):
     P = Panchangam(START, END)
     events = Builder(P, START, END).build()
     stamp = datetime.now(timezone.utc).replace(microsecond=0)
     # One feed per non-empty mix of categories, so the page's picker can offer any combination.
     # The three original categories together keep the name "all" for existing subscribers.
-    from itertools import combinations
     files = {}
     for r in range(1, len(ORDER) + 1):
         for combo in combinations(ORDER, r):
@@ -94,6 +130,12 @@ def main(outdir="."):
     for fn, c in files.items():
         with open(f"{outdir}/{fn}", "wb") as f:
             f.write(c.to_ical())
+    # Apple setup profiles: one tap installs each chosen category as its own subscribed
+    # calendar, so people can show/hide each one later in the Calendar app.
+    for r in range(1, len(ORDER) + 1):
+        for combo in combinations(ORDER, r):
+            with open(f"{outdir}/tamil-brahmin-{'-'.join(combo)}.mobileconfig", "wb") as f:
+                f.write(mobileconfig(combo))
     # JSON for the page's upcoming-dates list
     import json
     with open(f"{outdir}/events.json", "w") as f:

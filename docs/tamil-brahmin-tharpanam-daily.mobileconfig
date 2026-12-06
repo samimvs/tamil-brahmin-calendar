@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Tamil Brahmin – Tharpanam</string>
+			<key>PayloadIdentifier</key>
+			<string>io.github.samimvs.tamilbrahmin.tharpanam</string>
+			<key>PayloadType</key>
+			<string>com.apple.subscribedcalendar.account</string>
+			<key>PayloadUUID</key>
+			<string>3059B927-D601-5B4E-AC44-32D4D1CEEC25</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>SubCalAccountDescription</key>
+			<string>Tamil Brahmin – Tharpanam</string>
+			<key>SubCalAccountHostName</key>
+			<string>https://samimvs.github.io/tamil-brahmin-calendar/tamil-brahmin-tharpanam.ics</string>
+			<key>SubCalAccountUseSSL</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Tamil calendar – daily star</string>
+			<key>PayloadIdentifier</key>
+			<string>io.github.samimvs.tamilbrahmin.daily</string>
+			<key>PayloadType</key>
+			<string>com.apple.subscribedcalendar.account</string>
+			<key>PayloadUUID</key>
+			<string>4C4406F7-CC33-5A84-A5BB-8CAB29CBABA4</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>SubCalAccountDescription</key>
+			<string>Tamil calendar – daily star</string>
+			<key>SubCalAccountHostName</key>
+			<string>https://samimvs.github.io/tamil-brahmin-calendar/tamil-brahmin-daily.ics</string>
+			<key>SubCalAccountUseSSL</key>
+			<true/>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Adds these Tamil Brahmin calendars as separate subscribed calendars: Tharpanam, Daily star. Show or hide each one in the Calendar app.</string>
+	<key>PayloadDisplayName</key>
+	<string>Tamil Brahmin Calendar</string>
+	<key>PayloadIdentifier</key>
+	<string>io.github.samimvs.tamilbrahmin.profile.tharpanam-daily</string>
+	<key>PayloadOrganization</key>
+	<string>samimvs.github.io/tamil-brahmin-calendar</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>E2CBAF73-2A4D-57F1-97E2-68EBFCA886D3</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

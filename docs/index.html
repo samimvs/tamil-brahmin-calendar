@@ -28,6 +28,12 @@
   a.btn{display:inline-block;text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:9px;border:1px solid var(--accent);color:var(--accent)}
   a.btn.primary{background:var(--accent);color:var(--card)}
   .warn{color:var(--f);font-size:14px;margin:0}
+  .opt{border-top:1px solid var(--line);padding:14px 0 4px}
+  .opt:first-child{border-top:0;padding-top:4px}
+  .opt .muted{margin:4px 0 10px}
+  .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 8px;margin-left:6px;vertical-align:1px}
+  .tiny{font-size:13px;color:var(--muted);margin:10px 0 0}
+  .tiny a{color:var(--accent)}
   ul{padding-left:20px;margin:6px 0}
   li{margin:4px 0}
   .ev{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
@@ -58,7 +64,7 @@
 
   <section class="card">
     <h2>1. Choose what you want</h2>
-    <p class="muted">You'll get one calendar with just these.</p>
+    <p class="muted">Untick anything you don't want.</p>
     <div class="choices">
       <label class="choice"><input type="checkbox" value="tharpanam" checked>
         <div><b><i class="dot" style="background:var(--t)"></i>Tharpanam and rituals</b>
@@ -66,7 +72,7 @@
       <label class="choice"><input type="checkbox" value="festival" checked>
         <div><b><i class="dot" style="background:var(--f)"></i>Festivals</b>
         <span>Pongal, Puthandu, Avani Avittam, Varalakshmi Vratam, Navaratri, Deepavali, Karthigai Deepam and more</span></div></label>
-      <label class="choice"><input type="checkbox" value="vratam">
+      <label class="choice"><input type="checkbox" value="vratam" checked>
         <div><b><i class="dot" style="background:var(--v)"></i>Monthly vratams</b>
         <span>Ekadasi, Pradosham, Sankatahara Chaturthi, Sashti, Pournami – about 7 a month</span></div></label>
       <label class="choice"><input type="checkbox" value="daily" checked>
@@ -74,8 +80,20 @@
         <span>Tamil date and star (nakshatram) on every day, with tithi and sunrise/sunset in the notes. No alerts.</span></div></label>
     </div>
     <h2>2. Add it to your calendar</h2>
-    <div class="row" id="links"></div>
     <p class="warn" id="none" hidden>Pick at least one.</p>
+    <div id="add">
+      <div class="opt">
+        <b>Separate calendars</b> <span class="tag">Recommended for iPhone and Mac</span>
+        <p class="muted">One tap adds each choice as its own calendar. Later, switch any of them on or off in the Calendar app under <em>Calendars</em>.</p>
+        <div class="row" id="sep"></div>
+        <p class="tiny" id="google-sep"></p>
+      </div>
+      <div class="opt">
+        <b>One calendar</b>
+        <p class="muted">A single link with everything you ticked. To change what's in it later, come back here and subscribe again.</p>
+        <div class="row" id="links"></div>
+      </div>
+    </div>
   </section>
 
   <section class="card">
@@ -88,6 +106,7 @@
   <h3>About the reminders</h3>
   <ul>
     <li>Your own calendar app shows two reminders: 6 PM the day before and 6 AM on the day. Nothing is sent from this site, and we never see who subscribes.</li>
+    <li><strong>Separate calendars on iPhone:</strong> after tapping the button, open Settings → <em>Profile Downloaded</em> → Install. iPhone labels it "Unverified" because it isn't signed by a company; it only adds the calendar links shown on the install screen, and you can remove it anytime in Settings → General → VPN &amp; Device Management. Then check each calendar's <strong>Remove Alerts</strong> setting (below).</li>
     <li><strong>iPhone and iPad:</strong> when you subscribe, tap <em>Subscription Details</em> (or later, Settings → Calendar → Accounts → Subscribed Calendars) and turn <strong>Remove Alerts</strong> off. It's on by default, which hides the reminders.</li>
     <li><strong>Mac:</strong> in the subscription dialog, untick <strong>Remove: Alerts</strong>.</li>
     <li><strong>Google Calendar:</strong> Google ignores reminders in subscribed calendars. Open the calendar's settings and add your own notification. New dates can take up to a day to appear.</li>
@@ -124,18 +143,32 @@
     return "tamil-brahmin-" + sel.join("-") + ".ics";
   }
 
-  function renderLinks() {
-    const sel = selected();
-    links.innerHTML = "";
-    none.hidden = sel.length > 0;
-    if (!sel.length) return;
-    const https = new URL(feedFile(sel), base).href;
+  const NAME = {tharpanam: "Tharpanam", festival: "Festivals", vratam: "Vratams", daily: "Daily star"};
+
+  function feedLinks(file) {
+    const https = new URL(file, base).href;
     const webcal = https.replace(/^https?:/, "webcal:");
     const google = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
+    return {https, webcal, google};
+  }
+
+  function renderLinks() {
+    const sel = selected();
+    none.hidden = sel.length > 0;
+    document.getElementById("add").hidden = !sel.length;
+    if (!sel.length) return;
+    // Separate calendars: Apple setup profile + per-calendar Google links
+    const prof = new URL("tamil-brahmin-" + sel.join("-") + ".mobileconfig", base).href;
+    document.getElementById("sep").innerHTML =
+      `<a class="btn primary" href="${prof}">Add to iPhone / Mac (${sel.length} calendar${sel.length > 1 ? "s" : ""})</a>`;
+    document.getElementById("google-sep").innerHTML = "Google Calendar: add each one – " +
+      sel.map(k => `<a href="${feedLinks("tamil-brahmin-" + k + ".ics").google}" target="_blank" rel="noopener">${NAME[k]}</a>`).join(" · ");
+    // One calendar
+    const one = feedLinks(feedFile(sel));
     links.innerHTML =
-      `<a class="btn primary" href="${webcal}">Apple Calendar</a>
-       <a class="btn" href="${google}" target="_blank" rel="noopener">Google Calendar</a>
-       <a class="btn" href="${https}" download>Download .ics</a>`;
+      `<a class="btn" href="${one.webcal}">Apple Calendar</a>
+       <a class="btn" href="${one.google}" target="_blank" rel="noopener">Google Calendar</a>
+       <a class="btn" href="${one.https}" download>Download .ics</a>`;
   }
 
   function esc(s) { return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }

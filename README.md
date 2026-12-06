@@ -10,13 +10,18 @@ Free calendar feeds for Tamil Brahmin (Smartha) tharpanam days, festivals and mo
 | Festivals | Pongal, Puthandu, Avani Avittam, Gayatri Japam, Varalakshmi Vratam, Vinayagar Chathurthi, Navaratri, Deepavali, Karthigai Deepam, Vaikunta Ekadasi and more |
 | Monthly vratams | Ekadasi (Smartha dates), Pradosham, Sankatahara Chaturthi, Sashti, Pournami |
 | Daily Tamil calendar | Every day shows the Tamil date and star (nakshatram), e.g. "⭐ Swathi → Visakam · Karthigai 20". Notes give the Tamil year, star and tithi end times, and sunrise/sunset. No alerts. |
-| Any mix | The page lets people tick what they want (for example, only tharpanam, or only festivals) and gives one subscribe link for that mix |
+| Any mix | Tick what you want and add it as separate calendars (switch each on/off later) or as one combined calendar |
 
 Each event shows the Tamil date and the tithi, star or transit times in IST. Every tharpanam, festival and vratam has two alerts: 6 PM the evening before and 6 AM on the day. The daily Tamil calendar has none.
 
 ## How to subscribe
 
-Open https://samimvs.github.io/tamil-brahmin-calendar/, tick what you want, and tap **Apple Calendar** or **Google Calendar**. The page also lists upcoming dates for whatever you've picked.
+Open https://samimvs.github.io/tamil-brahmin-calendar/ and untick anything you don't want (all four are ticked by default). Then choose how to add it:
+
+- **Separate calendars (recommended on iPhone and Mac):** one tap installs an Apple setup profile that adds each choice as its own subscribed calendar. Show or hide each one any time in the Calendar app under *Calendars*. iPhone marks the profile "Unverified" because it isn't signed; it only contains the calendar links, and can be removed in Settings → General → VPN & Device Management. On Google Calendar, add each calendar's link separately.
+- **One calendar:** a single link with everything ticked. To change what's in it, subscribe again with a different mix.
+
+The page also lists upcoming dates for whatever you've picked.
 
 Reminders (6 PM the evening before and 6 AM on the day) come from your own calendar app – nothing is sent from this site.
 
